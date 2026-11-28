@@ -1,0 +1,48 @@
+{
+  "task_id": "001-agent-benchmark-studio",
+  "condition_id": null,
+  "replicate": 1,
+  "environment": {
+    "platform": null,
+    "app_version": null,
+    "model_label": null,
+    "reasoning_label": null,
+    "orchestration_details": null,
+    "os": null,
+    "hardware": null,
+    "tools_and_mcp": null,
+    "approval_and_sandbox": null,
+    "instruction_sha256": null,
+    "skill_revision_or_sha256": null,
+    "skill_loaded": null,
+    "skill_loading_evidence": null,
+    "confounds": []
+  },
+  "prompt_sha256": null,
+  "time_limit_minutes": null,
+  "first_pass": {
+    "started_at": null,
+    "ended_at": null,
+    "wall_seconds": null,
+    "end_reason": null,
+    "agent_claimed_complete": null,
+    "avoidable_early_stop": null,
+    "continuation_prompts": 0,
+    "clarification_replies": null,
+    "approval_replies": null,
+    "usage": {"value": null, "unit": null, "source": null},
+    "acceptance": {},
+    "agent_verified_case_ids": [],
+    "rubric": {
+      "visual_design": null,
+      "functional_completeness": null,
+      "usability": null,
+      "engineering_quality": null,
+      "autonomy": null,
+      "verification_quality": null
+    },
+    "evidence": [],
+    "notes": null
+  },
+  "follow_up": null
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "task": "002-portfolio",
+    "submission": "codex-baseline",
+    "archive": "Folio-本地投资组合.zip",
+    "path": "public/assets/folio-cjk.woff2",
+    "reason": "font binary not redistributed; restore from original archive if needed",
+    "sha256": "7d71c60114c64ac3881d72547aceb5d9d27d1ee3b5f82960c2b97a3d777e5acf"
+  }
+]

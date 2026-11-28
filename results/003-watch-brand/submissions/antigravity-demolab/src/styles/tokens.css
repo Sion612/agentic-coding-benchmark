@@ -1,0 +1,60 @@
+:root {
+  /* Palette: Alpine Midnight & Architectural Platinum + Flame-Blued Steel */
+  --bg-midnight: #070e1a;
+  --bg-midnight-elevated: #0e182a;
+  --bg-midnight-soft: #132138;
+  --text-on-dark: #f4f7fb;
+  --text-on-dark-muted: #a3b2c6;
+  --border-dark: rgba(244, 247, 251, 0.14);
+  --border-dark-strong: rgba(244, 247, 251, 0.28);
+
+  --bg-platinum: #f4f6f9;
+  --bg-platinum-subtle: #e8edf3;
+  --bg-platinum-card: #ffffff;
+  --text-on-light: #0a1322;
+  --text-on-light-muted: #475569;
+  --border-light: rgba(10, 19, 34, 0.12);
+  --border-light-strong: rgba(10, 19, 34, 0.26);
+
+  /* Single Deliberate Accent: Flame-Blued Steel */
+  --accent-on-light: #1b4b8a;
+  --accent-on-light-hover: #143a6b;
+  --accent-on-dark: #6ba4eb;
+  --accent-on-dark-hover: #8cb9f2;
+  --lume-glow: #64d2ff;
+
+  /* Strictly 2 Font Families */
+  --font-display: 'Noto Serif SC', Georgia, serif;
+  --font-sans: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Typography Scale: Exempt Brand & Hero + Strictly 3 Body Sizes */
+  --text-brand: 1.5rem;
+  --text-hero: clamp(2.75rem, 5.2vw, 5rem);
+  --text-heading: clamp(2rem, 3.4vw, 3.125rem);
+  --text-body: 1.0625rem;
+  --text-sm: 0.875rem;
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-pad: clamp(4.5rem, 8vw, 7.5rem);
+  --header-height: 72px;
+
+  /* Radii & Motion */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-med: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

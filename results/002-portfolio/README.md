@@ -1,6 +1,6 @@
 # Round 2 — Local portfolio management
 
-一句话任务。用户随后明确纠正了应用名与实验组之间的对应关系。本页和 ../submissions.json 是权威映射。原证据包为审查时的历史快照，其旧报告中的配置归属错误，不应按其旧组别进行推断。
+一句话任务。用户随后明确纠正了应用名与实验组之间的对应关系。本页和 `../submissions.json` 是权威映射。原证据包为审查时的历史快照，其旧报告中的配置归属错误，不应按其旧组别进行推断。
 
 | 用户最终组号 | 应用 | 正确配置 | 原始证据 ID | 自带测试复跑 |
 |---|---|---|---|---:|
@@ -20,4 +20,4 @@
 
 Antigravity 两份主动扩展高级分析，缺陷与选定范围有关，不能简单等价为智力差距。DemoLab 不是金融计算 Skill，不能把超卖校验改善归因于它。
 
-历史原始评测包 portfolio-benchmark-evidence.zip 待上传。在其中按**原证据 ID**定位脚本、日志和 JSON；旧 portfolio-benchmark-review.md 中的增强标签已经被本页更正。未重新执行测试。本次无过程日志，无法判断早停、人工干预或真实配置加载。
+证据：[历史原始评测包](evidence/portfolio-benchmark-evidence.zip)。在其中按**原证据 ID**定位脚本、日志和 JSON；旧 `portfolio-benchmark-review.md` 中的增强标签已经被本页更正。未重新执行测试。本次无过程日志，无法判断早停、人工干预或真实配置加载。

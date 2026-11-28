@@ -1,0 +1,22 @@
+
+> agent-benchmark-studio@1.0.0 test:browser
+> node tests/browser.mjs
+
+Browser 158.0.4370.45 · C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe
+PASS 1 离线入口、页面标识、初始持久化及四项指标
+PASS 2 周/月趋势、月均值、键盘提示及图例切换
+PASS 3 全局来源筛选和零样本显示
+PASS 4 多词检索、组合筛选、数值排序和无结果恢复
+PASS 5 分页、任务详情、键盘关闭与焦点归还
+PASS 6 双 Agent 选择、互换、分类型对照和图表指标切换
+PASS 7 新增两条实测记录、数值校验、保存详情和总览重算
+PASS 8 编辑到零分后更新均值、刷新和重开页面保留修改
+PASS 9 取消删除、确认删除、刷新后保留删除结果
+PASS 10 手机三页布局、底部导航、窄屏表单及触屏增删
+PASS 11 320、768、1024、1280 像素宽下三个页面均无全页横向溢出
+PASS 12 仅剩一位 Agent、删除最后一条及空库刷新
+PASS 13 双标签并发新增不会丢行，过期编辑会显示冲突
+PASS 14 写入失败保留表单、重试成功、损坏数据得到保护
+PASS 15 关闭整个浏览器后，用同一独立配置重新打开仍能读取已保存的记录
+PASS 16 离线全流程无外部网络请求、页面异常及控制台错误或警告
+Verified 16 browser scenarios.

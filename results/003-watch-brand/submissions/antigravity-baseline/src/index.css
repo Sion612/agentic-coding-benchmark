@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0A0B0D;
+  --color-charcoal: #111318;
+  --color-stage: #0D0E12;
+  --color-ivory-archival: #F4F0E8;
+  --color-ivory-secondary: #EAE3D5;
+  --color-ink-deep: #161513;
+  --color-ink-muted: #5C574E;
+  --color-gold-5n: #C8A878;
+  --color-gold-hover: #DFC295;
+  --color-blued-steel: #2D5A8E;
+  --color-ivory-warm: #F3EFE6;
+  --color-stone-muted: #9C968B;
+}
+
+@layer base {
+  html {
+    background-color: #0A0B0D;
+    color: #F3EFE6;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0B0D;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(200, 168, 120, 0.28);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(200, 168, 120, 0.5);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-gold {
+  border-color: rgba(200, 168, 120, 0.22);
+}
+
+.film-grain {
+  background-image: radial-gradient(rgba(243, 239, 230, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom minimal horological range slider */
+input[type="range"].horology-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].horology-slider::-webkit-slider-runnable-track {
+  height: 1px;
+  background: rgba(200, 168, 120, 0.35);
+}
+
+input[type="range"].horology-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #C8A878;
+  border: 2px solid #0A0B0D;
+  box-shadow: 0 0 0 1px rgba(200, 168, 120, 0.6);
+  margin-top: -6.5px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].horology-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+  background: #DFC295;
+}

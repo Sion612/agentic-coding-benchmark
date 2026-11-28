@@ -11,6 +11,6 @@
 
 四组都通过生产构建。功能项分母不包含单列的原交付验证证据项 F16。清单不是加权质量评分；测试数量不是质量评分。视觉判断：D 比 C 有小幅清爽改善，A/B 整体稳健。
 
-原始评测证据包 agent-benchmark-review-evidence.zip 待上传，从 review-results.json 开始。C 的原压缩包含 C 和 D 两个项目，完整归档仅保留其 C 目录，D 单独归档。未观察到 Codex 增强的明确成品收益，DemoLab 无明显功能收益。
+证据包：[原始评测证据](evidence/agent-benchmark-review-evidence.zip)，从 `review-results.json` 开始。C 的原压缩包含 C 和 D 两个项目，本仓库仅保留其 C 目录，D 单独归档。未观察到 Codex 增强的明确成品收益，DemoLab 无明显功能收益。
 
 仅评价提交版本；首次完成状态、催促次数、耗时和生成时的自我验证覆盖率未知。

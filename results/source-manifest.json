@@ -1,0 +1,2438 @@
+[
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/README.md",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/README.md",
+    "sha256": "aff3f150f8ab20994108a8f0981d554b7d2bfec44d1449e17c3d46fda07f3f48",
+    "size": 4325
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/index.html",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/index.html",
+    "sha256": "d050c71206598c0756fff2f6ebff5a1ebd6c150339a6cfb6a3481640c4e06c5c",
+    "size": 755
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/package-lock.json",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/package-lock.json",
+    "sha256": "ffa46e9d05b2231a239c9e066cc786bd99878a600da4431d133182c19996ad62",
+    "size": 64330
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/package.json",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/package.json",
+    "sha256": "a78db9203dd92d4d049cd8894bd3e2c80da8890e102cda534ceded19322965bd",
+    "size": 896
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/scripts/embed-notices.mjs",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/scripts/embed-notices.mjs",
+    "sha256": "f6ce953bf86b2ee1df3d8d33eb9a24d21dccd1ed8fdfe6dab4dd35d9987ca828",
+    "size": 847
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/App.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/App.tsx",
+    "sha256": "d2ddb1511a15ed6631466d3101a3ec622a8bdc9c2ea89be131e20ba73ba8861a",
+    "size": 8743
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/Comparison.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/Comparison.tsx",
+    "sha256": "a3811f26ea8c259c16e46ee10684c88a7f4361445c5ef2f7b955c835e841855e",
+    "size": 7981
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/Overview.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/Overview.tsx",
+    "sha256": "501bf3cc6346c8bd8952e134ea9fba2890e3554ec45858d1b7b870119066cdb3",
+    "size": 4595
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/RecordDialogs.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/RecordDialogs.tsx",
+    "sha256": "3aa14d6cd449dc18a0e3ef8877d58dacbba20c69c1dd9e523194188c6716a858",
+    "size": 11698
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/Records.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/Records.tsx",
+    "sha256": "920a83a1c4b4fad651c9c4166800babac57fac9a557e8222a2087106b9119e34",
+    "size": 8200
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/Trend.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/Trend.tsx",
+    "sha256": "313faf1991f07219a0273a20aa8bd9fdbe4eafa41afdfe40ee12ef492bddd798",
+    "size": 7423
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/main.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/main.tsx",
+    "sha256": "efe9e40946efb37044d1728f85755203d50f671ae4b2882ab8e12e0b9369b47e",
+    "size": 207
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/model.ts",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/model.ts",
+    "sha256": "7db933914ed1ad1816bf9b630e36a78f097fbb9f40fa11f49fe6ddc3d6bf3014",
+    "size": 6839
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/seed.ts",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/seed.ts",
+    "sha256": "aa0259909e581775227431b11dcf26e3ad34eb432f40aec963901359b4829c30",
+    "size": 5795
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/storage.ts",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/storage.ts",
+    "sha256": "e187d73622e052c98f5ba090502a7e81c76811ee66d57db909f98f219ed04e0f",
+    "size": 5582
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/styles.css",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/styles.css",
+    "sha256": "77a2b125a21222ca7b8a041a108e63e54ff9e3816d6c6eae4d97a4d13b982233",
+    "size": 35352
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/src/ui.tsx",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/src/ui.tsx",
+    "sha256": "8c70021500e3cf20cfee6810dba0cb3391dcabaee68545e10445ab86f522b727",
+    "size": 4133
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/tests/browser.mjs",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/tests/browser.mjs",
+    "sha256": "323986ea51ff628e8a7efe3e10e225b1fcb86064942cedb9015e144c7d072f50",
+    "size": 22911
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/tests/metrics.test.mjs",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/tests/metrics.test.mjs",
+    "sha256": "157e3968a7c4f3addce2a3d81c7569adc94769e6f4d31251396c4bd24b6e810f",
+    "size": 4430
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/tsconfig.json",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/tsconfig.json",
+    "sha256": "664d04f70757d7953afdf02db7d297ca57ae6394227cd70f3c2c0226621d5a17",
+    "size": 418
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/vite.config.ts",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/vite.config.ts",
+    "sha256": "fb3593db27b04aba566b55a60562a91f31203e9a5c3c438ae2bcee5f9179da8b",
+    "size": 252
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/Agent对比.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/Agent对比.png",
+    "sha256": "ad4838163cd941970925e15dd9cf8dc5c6911d433e4d311426c7e5366652d1e8",
+    "size": 93255
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/Chrome.log",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/Chrome.log",
+    "sha256": "aa5b2bd6e965a647608e5b9e72177af61294c8e8cf549b49f110ed8c2ee3137e",
+    "size": 1342
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/Edge.log",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/Edge.log",
+    "sha256": "5f95e713eb61969227d91124941f5f274039349b5104a16ba38806ea31f74ea9",
+    "size": 1349
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/手机对比.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/手机对比.png",
+    "sha256": "878b0eedfa5294196b93f4e2321a1ca587e490306fecd1ca4db0ff17054a3d04",
+    "size": 48160
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/手机总览.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/手机总览.png",
+    "sha256": "4bb3f4cad67ad062306908a40ffa9b72501a236122b18ab886bd0f4168b8c658",
+    "size": 66030
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/手机记录.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/手机记录.png",
+    "sha256": "1b46d744b16150fdae8a30c351ed7783176087a0d6a18225290410be07a50657",
+    "size": 50389
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/桌面总览.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/桌面总览.png",
+    "sha256": "91ee2bea5e7353dd24536088cb43dcb8aa71eb51f83b21efcd4af68a454a3115",
+    "size": 158888
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/设计参考.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/设计参考.png",
+    "sha256": "5307aa621600dc59d1908b9bf22fdaf6df6466fc318a68044f2d29db1802ac6f",
+    "size": 1496026
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/评测记录.png",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/评测记录.png",
+    "sha256": "f2f50c58c880bda43c848512f39b6e271245a81f82864c2db65c98ffbdbac03e",
+    "size": 129298
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-baseline/验证/验收记录.md",
+    "archive": "Agent-Benchmark-Studio codex no agent md.zip",
+    "archive_entry": "Agent-Benchmark-Studio/验证/验收记录.md",
+    "sha256": "12dbe45d0afd5890ac340797517c16e3adf4c6a75d74c76be931e20e061d91ca",
+    "size": 5071
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/index.html",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/index.html",
+    "sha256": "d330faf8c67fc5737384cf38168137cad507f5832757d2aaa42c339020c84f22",
+    "size": 558
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/package-lock.json",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/package-lock.json",
+    "sha256": "da595e9eee6d231df8d796f0297fe8c820d24f0b81f9242af409993520f2afda",
+    "size": 63847
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/package.json",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/package.json",
+    "sha256": "df7d0fa71f8e161b08dca5abcdbd7d5a85213252daa3dfbc5b2a34540f3cf5a6",
+    "size": 763
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/README.md",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/README.md",
+    "sha256": "a28bc880caf7dab92ccb2f0897ac3091b16536eaefc922b46788c1fbb607fcb7",
+    "size": 7154
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/tsconfig.json",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/tsconfig.json",
+    "sha256": "70b8dc1e93cc7347a992048c9fa70e2f53f2d903e05f400d2f303509e93e29f7",
+    "size": 431
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/vite.config.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/vite.config.ts",
+    "sha256": "55b9746d1646ddc77e6280317b5b1d1339059eb1c228ca70b858839aa81fae32",
+    "size": 904
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/scripts/preview.mjs",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/scripts/preview.mjs",
+    "sha256": "f72e1bb5110f9b3030e98c13214dfe6f1059d314858f3cbf57012a56cbc7427b",
+    "size": 1187
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/analysis.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/analysis.ts",
+    "sha256": "7b93e63a029d76c704d29f377f6957dc29157ae3d11e70992e03ba9423f35fd0",
+    "size": 1663
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/App.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/App.tsx",
+    "sha256": "227db58c09aaea6812eca29fa7d28b44043d6876cbef6b0dee19be058670eeba",
+    "size": 8928
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/compare.css",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/compare.css",
+    "sha256": "b13d99e19de18e7ed14fbb2badf5d5df4b880e9f5fb27b7290f5ba52cabd8d9d",
+    "size": 9444
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/env.d.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/env.d.ts",
+    "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "size": 38
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/main.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/main.tsx",
+    "sha256": "dd1d28c1cb4257e855ef1af18f6096ba28c388b7f4be0cef7822b3f4a3c5d72f",
+    "size": 158
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/records.css",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/records.css",
+    "sha256": "a80718425c3eea359c7b2d3b149703470af18808cb0754c2b1f3ab711adccc84",
+    "size": 13594
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/styles.css",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/styles.css",
+    "sha256": "adfae50c58046f166d76aa253733252e02a95431d271c3ba4ac85ea52f1e4de2",
+    "size": 21769
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/assets/brand.png",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/assets/brand.png",
+    "sha256": "07951d8c44bec52687dec6b0449a834f4f1d3398aa544828a0f8acf631fcccb1",
+    "size": 11831
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/components/RecordDialog.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/components/RecordDialog.tsx",
+    "sha256": "9b03b516d42f81485212622c66d7eae97058597db9d998261b2111440146db0c",
+    "size": 13933
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/components/TrendChart.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/components/TrendChart.tsx",
+    "sha256": "52caf00afa2e073b0bff145f788567f9793825ed695e850304ffa67180551d7e",
+    "size": 8203
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/components/ui.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/components/ui.tsx",
+    "sha256": "afce0c9237a7f6f60081f783b11fa37572900d4b5bd0bbff9e681fe322fd18b2",
+    "size": 3764
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/data/index.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/data/index.ts",
+    "sha256": "1391313f94faf66a1cf8352380b429d440d706cbaec484251edb5ed1b267fe64",
+    "size": 310
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/data/model.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/data/model.ts",
+    "sha256": "069a4fc52f649d4b4727373c275dcc186ee43fe2c6b62d8c69a95a3791198260",
+    "size": 3072
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/data/seed.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/data/seed.ts",
+    "sha256": "8ad363c6c0325eef44ad1706bad82163b8f2ca939a06aab025622b406998f0cd",
+    "size": 6220
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/data/storage.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/data/storage.ts",
+    "sha256": "e0db143188dd4d86ff117375eea6509f572b6a678c59c5e24d21ee3104506d16",
+    "size": 9484
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/pages/Compare.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/pages/Compare.tsx",
+    "sha256": "d3210af72107af207707fec9a7cbe548a94dd3bf69d3d0f5dfbb4812431fb7e3",
+    "size": 10460
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/pages/Overview.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/pages/Overview.tsx",
+    "sha256": "ec4bd7657e73dcdae8cf58a44dc557687298d05e17f0ec48153344c2cd8fbf0a",
+    "size": 6242
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/src/pages/Records.tsx",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/src/pages/Records.tsx",
+    "sha256": "f7002b110b7ac8285a4a03f6e3ea089ddec7f0ad6e48e2151c1f0aaae248519c",
+    "size": 11234
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/tests/analysis.test.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/tests/analysis.test.ts",
+    "sha256": "d465378f27e6610215801d3f812884847123d7653735d0e2b778d32c9bb4a778",
+    "size": 1706
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced/tests/data.test.ts",
+    "archive": "Agent-Benchmark-Studio(1).zip",
+    "archive_entry": "agent-benchmark-studio/tests/data.test.ts",
+    "sha256": "9c2f434a4fea2e0e9a12a8307aee6bd7d38f34603cf71e534fa8d8e3ce8f11f5",
+    "size": 9180
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/index.html",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/index.html",
+    "sha256": "a4fda1f9546cec324cbb7bb9eab38a1a7d6e34eaebead53e8612e54adc5542b3",
+    "size": 890
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/package-lock.json",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/package-lock.json",
+    "sha256": "566b60e174451a103a332e9bae39159dbf44bc528317aa4932dcb53a5d0fc2e3",
+    "size": 118276
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/package.json",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/package.json",
+    "sha256": "3decfbfd905776ae9247036259bc336e6bdae2663f8796cfb8e3947dc511a288",
+    "size": 685
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/README.md",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/README.md",
+    "sha256": "be1900ea74b2a834ccc0b47e4ac92412054a6332fa302ee0aa29662b07686301",
+    "size": 2534
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/App.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/App.tsx",
+    "sha256": "91c64d560d507987feb7689c7a11b38ae58c32083a437304b9a192d999a5ce5b",
+    "size": 8768
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/common/Badges.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/common/Badges.tsx",
+    "sha256": "0a448ab71a7e99aa008ac8e4db8f9261b3923d71eb324c7627797503edff58a1",
+    "size": 2502
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/common/BrandMark.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/common/BrandMark.tsx",
+    "sha256": "6a03d12835695d0a121719b1fcf368fbe794aef39fa37e06516f98f0e3de01de",
+    "size": 575
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/common/ConfirmDialog.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/common/ConfirmDialog.tsx",
+    "sha256": "40e22f61a6e4bcea25e9e10278b2d56cc0feeef5af1d8f07db95bef5c4637993",
+    "size": 2721
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/common/EmptyState.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/common/EmptyState.tsx",
+    "sha256": "28d815c00146394aa6e0b3db94858031134705a6fb7b8c8e6835db970f0d6c22",
+    "size": 818
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/compare/CategoryBarChart.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/compare/CategoryBarChart.tsx",
+    "sha256": "143f473725883dc9d6c6770168a944096f6a1c45fb4d31973bc23e814eef3ac6",
+    "size": 5918
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/compare/ComparePage.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/compare/ComparePage.tsx",
+    "sha256": "450b13be7477d653b860a3044be853301cd449ba4a48bccb58720576c6d22871",
+    "size": 16700
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/compare/RadarChart.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/compare/RadarChart.tsx",
+    "sha256": "f9bfff765943852be5e8b827dd4528aa5c4125f3c4c36f10c24fc3e08e62feec",
+    "size": 7443
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/compare/ScatterPlot.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/compare/ScatterPlot.tsx",
+    "sha256": "4ab60dbe2cfd083ee4b2a594756634382deba4050cff200b3709fac8980f5551",
+    "size": 7993
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/layout/AppShell.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/layout/AppShell.tsx",
+    "sha256": "4e34f68b1ba6945660c1179f16cd9fd3aae93e20ec3a01c89b27277befec8cd8",
+    "size": 8579
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/overview/AgentScorecards.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/overview/AgentScorecards.tsx",
+    "sha256": "ea6977172bbcbc3bff8fc5103ebeaf54e664a94aa5b7c569d70631928c853be7",
+    "size": 6819
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/overview/KpiStrip.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/overview/KpiStrip.tsx",
+    "sha256": "2b77a7a83bc1a4980e2bf124a4bed89b9e31a481ca667cbda3a484dde1db89c9",
+    "size": 2197
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/overview/OverviewPage.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/overview/OverviewPage.tsx",
+    "sha256": "16336c0dba177d30cf538342be5c60a98ed8b3d418c4abe07fd7c5d5c3893f89",
+    "size": 7379
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/overview/TaskFitMatrix.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/overview/TaskFitMatrix.tsx",
+    "sha256": "180868413bea0ed9db1b998a6c4f1b22020c7e82c7c1038d059baf73d07f5878",
+    "size": 7932
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/records/RecordDetailDrawer.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/records/RecordDetailDrawer.tsx",
+    "sha256": "d9b46a51dc79643e24f9fc0843ede36e34e8fe30dc6e171e25c859b67ee3a346",
+    "size": 7928
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/records/RecordFormModal.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/records/RecordFormModal.tsx",
+    "sha256": "18a44f111bed8c2b9b8602665e8b9d086af5e76f4d4b7877ab13bbaff93a64a6",
+    "size": 18439
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/components/records/RecordsPage.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/components/records/RecordsPage.tsx",
+    "sha256": "93086a9f42f24614ac44b91036ed5438c2663e5c9326cbc4b5e0aeeba111994b",
+    "size": 23352
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/data/seedRecords.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/data/seedRecords.ts",
+    "sha256": "23594d6b4be12da0b3f3c7ab69dc63f2811cbdc4a411f704b319f773c68ef16b",
+    "size": 12918
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/index.css",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/index.css",
+    "sha256": "ac1c2fa608d063ae6d8f8b38ce1f30dcc9ff01c788cb8a7231feb3f5c6ac50df",
+    "size": 1348
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/lib/agentTheme.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/lib/agentTheme.ts",
+    "sha256": "542769c2c279ddd447b7595de2f17b63fdaa565d1f3042c3a54488983b8c8921",
+    "size": 2271
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/lib/analytics.test.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/lib/analytics.test.ts",
+    "sha256": "b0a97423cb49a7aae44898d14bffe36d697e8da021e6b8491ee2fbcc7927dd4a",
+    "size": 7266
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/lib/analytics.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/lib/analytics.ts",
+    "sha256": "dd72f0a2fb36ef51511729a6d1e6f9b9c40d6756e38ebfad64ff0931513fd85d",
+    "size": 19870
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/lib/storage.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/lib/storage.ts",
+    "sha256": "7fd8dfcf7859c3dc363114e74837c6e8ccf445c69f44e30c4716e9a8ca7960fb",
+    "size": 4177
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/main.tsx",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/main.tsx",
+    "sha256": "8c9f8791b7df941efb1b1e10fdd916ca34d52ecc342f90e9c5bc742fc8628425",
+    "size": 231
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/src/types/benchmark.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/src/types/benchmark.ts",
+    "sha256": "389ee43edf83066f7532b5324260f65a102a1017b9eadb34612eeef59d51fa51",
+    "size": 1102
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/tsconfig.json",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/tsconfig.json",
+    "sha256": "d9729f1f3681a1c92b37c341d31c8d4c62f86e66021d71ab2713ad2934ff8b96",
+    "size": 509
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/vite.config.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/vite.config.ts",
+    "sha256": "d9b98d7664e4205ab8d304e8388573bde6e4e49bc6a0f562a37afcbf8febd4c2",
+    "size": 196
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-baseline/vitest.config.ts",
+    "archive": "agent-benchmark-studio-no demolab.zip",
+    "archive_entry": "agent-benchmark-studio-no demolab/vitest.config.ts",
+    "sha256": "eb73e22bd2c1fd664654eecbb5c526c649f0347a116c0508eab62c016dd85274",
+    "size": 122
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/index.html",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/index.html",
+    "sha256": "a7da0c7ff2909f9215a8096f4988da997cd990c52811b4e4ede9ed93915f8330",
+    "size": 675
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/package-lock.json",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/package-lock.json",
+    "sha256": "195c0b6643ad448b6334b519430bc6e584ef852efb5a8d7b916cd9ae1b2f434e",
+    "size": 118256
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/package.json",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/package.json",
+    "sha256": "3f8530b2ba03a021c593c16e12bc9a4ca9eaf1e967e9dfb9c70d0ced645202ea",
+    "size": 650
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/README.md",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/README.md",
+    "sha256": "e50895aaee46286a9934cde7731835fdcd9aee16163dcacbc2467d17f72b8cf5",
+    "size": 2599
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/App.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/App.tsx",
+    "sha256": "5792d3c4811b425b002d8ec52ed752eb115fb8c336578617ade618f21e4a8264",
+    "size": 8314
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/compare/AgentSelectorBar.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/compare/AgentSelectorBar.tsx",
+    "sha256": "dd3e37be6f6763273fa27fda6cad8867733fb4a5a7eabf6b6b1cf89babc6505c",
+    "size": 4390
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/compare/ComparePage.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/compare/ComparePage.tsx",
+    "sha256": "45d79c7e061d7c6e3e44dd095c29f29202d2a53dc8a27fe3267089ac9aabab73",
+    "size": 8644
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/compare/ComparisonRadarChart.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/compare/ComparisonRadarChart.tsx",
+    "sha256": "8f861ba021f42e8b0966b7ed183149358382b08ffed2c3a06375418c3e722f66",
+    "size": 7387
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/compare/TaskTypeCompareChart.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/compare/TaskTypeCompareChart.tsx",
+    "sha256": "1f4655bf910f39d5ef3c1658c36287f5b51ae039ba4bd6686378999b19de74df",
+    "size": 5813
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/layout/DataNoticeBar.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/layout/DataNoticeBar.tsx",
+    "sha256": "f9966bcb602cc619fa23540850caa03bfd0828db7d3bdbf6d37cb640a3e393e6",
+    "size": 2783
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/layout/TopNav.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/layout/TopNav.tsx",
+    "sha256": "11fc3052e7dec3eef4dd784426ace96fbf40c9fad5d738720bc3cf857134ee6d",
+    "size": 5996
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/overview/AgentSummaryChart.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/overview/AgentSummaryChart.tsx",
+    "sha256": "8023b132b135e46adeb697f4e7387736a54505132c1f9844d36e8abd1a3b9ac3",
+    "size": 5179
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/overview/CapabilityMatrix.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/overview/CapabilityMatrix.tsx",
+    "sha256": "e2bac170b821681d17bc62a3ca9d698941004082bb377ca25b2a76ecc8e32ac1",
+    "size": 7775
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/overview/EfficiencyScatterChart.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/overview/EfficiencyScatterChart.tsx",
+    "sha256": "74f5f74e7f201141c200f066be326d860bdcc2c530c60a13d88c03bc64f1c17a",
+    "size": 8798
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/overview/InsightsPanel.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/overview/InsightsPanel.tsx",
+    "sha256": "3fbce8e5f423715b78b1f5beec0802bffb248069ed69715a6cf4b7a32eca920d",
+    "size": 3309
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/overview/KpiStrip.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/overview/KpiStrip.tsx",
+    "sha256": "a2518f7d591ece6bb3b300e15c2d5591cf1a516d2e6b3568a96f2a57bf2ac810",
+    "size": 2268
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/overview/OverviewPage.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/overview/OverviewPage.tsx",
+    "sha256": "5bcbe4fefcaf73ba0468d00023b1ea83ae9c6f1f49f11bee52a1ceddeccf27bf",
+    "size": 2346
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/records/RecordFormModal.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/records/RecordFormModal.tsx",
+    "sha256": "d965f75ab628d52f0550f7ac6df29d37361607f14517f4cc3435ff1449f9e1e9",
+    "size": 20014
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/records/RecordsFilterBar.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/records/RecordsFilterBar.tsx",
+    "sha256": "2d25a77e57f0a41a4e672be0c6bf483e47453d8312d4831efdcd9701fab630ec",
+    "size": 7547
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/records/RecordsPage.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/records/RecordsPage.tsx",
+    "sha256": "ac350e569f16b2984af1ebb5f37fbedbf09942a92115e728d73363af356d91f5",
+    "size": 15767
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/records/TaskDetailDrawer.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/records/TaskDetailDrawer.tsx",
+    "sha256": "74847cdd84e6a065d037acaade835c2f01d21452fb5ea9d4f8038082ba07d028",
+    "size": 9117
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/shared/AgentIndicator.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/shared/AgentIndicator.tsx",
+    "sha256": "237d6002e6688ed5c8411d0fb10a30afd1406c87416689b14f5885111882a36b",
+    "size": 751
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/shared/ConfirmDialog.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/shared/ConfirmDialog.tsx",
+    "sha256": "1875bffdb29c062589b4bb98053b774eb1e6e509113418277e303fc1ed930b95",
+    "size": 2975
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/components/shared/StatusBadge.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/components/shared/StatusBadge.tsx",
+    "sha256": "21e94115670cc84d1d31f5e1db1423b8893f56b96e9d983c61408aee115966d6",
+    "size": 556
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/data/seedRecords.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/data/seedRecords.ts",
+    "sha256": "1f6c7210eb0e1e60a2b4aad832de5f12c05ef2e96463e6ec9b5ef538267a2be1",
+    "size": 16616
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/index.css",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/index.css",
+    "sha256": "12de9eaa999540849aa1ef743b0f44d55d1079512e81f7b8a20c26c5f98b989a",
+    "size": 1958
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/lib/analytics.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/lib/analytics.ts",
+    "sha256": "37a0b94b4caea564af56bf68732091094055bd6e8cc45573b15e33c3f3fe6173",
+    "size": 21507
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/lib/filters.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/lib/filters.ts",
+    "sha256": "5164a80d05c26b6f185486ab535b3a5ff2c115a5573db3ad52c7618623d44cf3",
+    "size": 2577
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/lib/storage.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/lib/storage.ts",
+    "sha256": "b6c2c8eb5963fed12ad8eb945acca0fc5f9716d6d3110524ac53526985c646bd",
+    "size": 2679
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/lib/__tests__/analytics.test.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/lib/__tests__/analytics.test.ts",
+    "sha256": "ab9e5c98418d267010399e3b2cee921034fc407793209a3443c1231a74f3aa11",
+    "size": 3655
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/lib/__tests__/storage.test.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/lib/__tests__/storage.test.ts",
+    "sha256": "b79b2292de485ce4e4175235ad809af26fab7b022375183264d6da24ea610c31",
+    "size": 1616
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/main.tsx",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/main.tsx",
+    "sha256": "8c9f8791b7df941efb1b1e10fdd916ca34d52ecc342f90e9c5bc742fc8628425",
+    "size": 231
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/types/benchmark.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/types/benchmark.ts",
+    "sha256": "c12de1b39b0bb5157175260d522236b33c36505cef5b359447c1ebf1fddb0d2a",
+    "size": 2864
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/src/vite-env.d.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/src/vite-env.d.ts",
+    "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "size": 38
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/tsconfig.json",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/tsconfig.json",
+    "sha256": "30b13183f89d3a1f77d5cbefffd97dcce4353449a49781dbdbe650aff07abe4f",
+    "size": 551
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/vite.config.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/vite.config.ts",
+    "sha256": "d9b98d7664e4205ab8d304e8388573bde6e4e49bc6a0f562a37afcbf8febd4c2",
+    "size": 196
+  },
+  {
+    "path": "results/001-agent-benchmark-studio/submissions/antigravity-demolab/vitest.config.ts",
+    "archive": "agent-benchmark-studio.zip",
+    "archive_entry": "agent-benchmark-studio/vitest.config.ts",
+    "sha256": "0813a099f859bee087824d5e35502f584de829b9042201d05092d3ae462b3cfe",
+    "size": 142
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/启动 Folio.cmd",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/启动 Folio.cmd",
+    "sha256": "ea1fb376f0fa4c9ee10ab9d9f120fa76726c3d818ecf264302eea7337503ca40",
+    "size": 236
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/index.html",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/index.html",
+    "sha256": "1812f4a3880b50881034e102bd312cd776fab929fe3e6b1313b2ddff097c1106",
+    "size": 566
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/package-lock.json",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/package-lock.json",
+    "sha256": "fb3ca21159319a785178aaa2c806dcf99392dfc1ccbb49cbaf9c45e60a8e3283",
+    "size": 62604
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/package.json",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/package.json",
+    "sha256": "12c51301ff15a0bbacce600d7f00bc6e0384d46040560d83cfdda88d49016048",
+    "size": 627
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/README.md",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/README.md",
+    "sha256": "efec16caf8156281e4c54bcca30aaae0e9ca74175c717146dc8f937e235c2d57",
+    "size": 3245
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/start.mjs",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/start.mjs",
+    "sha256": "820326eb4d3cb2045b2dae2ed9fd1b765fbe88dae0ed2896ad9f3e56d10b022f",
+    "size": 3495
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/THIRD-PARTY-NOTICES.txt",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/THIRD-PARTY-NOTICES.txt",
+    "sha256": "363ef33afb2272a2eaf581ebbb636956afb6cc9085aa1df743bf2ed18cb7ec64",
+    "size": 11910
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/tsconfig.json",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/tsconfig.json",
+    "sha256": "f350fbd3ee6c083a22acfc7c0215f2c4cf6cf9a9c6b7ac3fbd33f0c30148c75b",
+    "size": 448
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/vite.config.ts",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/vite.config.ts",
+    "sha256": "300352a9611581a8a134465f7e2515086d06cab90e8960c712ab52f81cf3a2d9",
+    "size": 180
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/amd.svg",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/amd.svg",
+    "sha256": "c4c2f985dc1427aa7a54e3f80ef5ca35dba911bbed184a0dc6def148c1dfa420",
+    "size": 567
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/apple.svg",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/apple.svg",
+    "sha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c",
+    "size": 650
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/bitcoin.svg",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/bitcoin.svg",
+    "sha256": "9c1547b0246bd3e83b4ade35132279ab12d0388ae3f9f436dc6a3a9e29e68e9b",
+    "size": 908
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/ethereum.svg",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/ethereum.svg",
+    "sha256": "0ba6a9ca2c62e9a0c7f61b3053a9065cd8b48f1f35cd782edd1f7e49b1d729c2",
+    "size": 228
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/folio-mark.png",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/folio-mark.png",
+    "sha256": "ceba4b1ba6b0c19c376a086b9cdc023d8bfa02b70b6b233d93145e4ecdb62409",
+    "size": 12930
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/Inter-OFL.txt",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/Inter-OFL.txt",
+    "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+    "size": 4477
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/Noto-OFL.txt",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/Noto-OFL.txt",
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "size": 4388
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/nvidia.svg",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/nvidia.svg",
+    "sha256": "b0e4cfc12712c840d4d630c9a717200fbd09aeeadbd3faeac13bda2e2ed050b0",
+    "size": 881
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/terrain.webp",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/terrain.webp",
+    "sha256": "c193d1d7b3e42749e5e1f6cba670cf89d27c3b3231516551d7c8b4e97866b6a2",
+    "size": 49696
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/public/assets/tesla.svg",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/public/assets/tesla.svg",
+    "sha256": "4b94d9eaf23849d6feec7a9c819e3699a35cbb76045ba7d482d17cbcc97414a5",
+    "size": 541
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/App.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/App.tsx",
+    "sha256": "74b21e277e0ab742e70f4fc4ece6ce1a15633104ba5a399abec3ee1a56f32d6b",
+    "size": 13881
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/main.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/main.tsx",
+    "sha256": "c2e407303a7b23f69c4c62bae669686764391d8afec1a529fa64b12f8f17f086",
+    "size": 154
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/styles.css",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/styles.css",
+    "sha256": "f7f3892ae5f07d69b2f9ed75e095fc84f6364430768428e29f4b5ba04eb3eebd",
+    "size": 42058
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/components/Charts.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/components/Charts.tsx",
+    "sha256": "2c0d44e0edde9debc7b27fd7302d20f12a7f361a25fc8485e5203ccb44f20e61",
+    "size": 13201
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/components/DetailDialog.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/components/DetailDialog.tsx",
+    "sha256": "619d0a46efba6491992bd303f511559e322943564d16dc18c4e68a6ba45be0d6",
+    "size": 5802
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/components/PortfolioPanels.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/components/PortfolioPanels.tsx",
+    "sha256": "a55f5ec6f663358805e03e03ed98df14d29c352152bf3ead83a4d06b94152adb",
+    "size": 9136
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/components/TradeDialog.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/components/TradeDialog.tsx",
+    "sha256": "58d4b07045dbd68fbd65fd5e006c722df6f65a12353ed1e30146ad723e8fe0fb",
+    "size": 11672
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/components/UI.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/components/UI.tsx",
+    "sha256": "04a75843a434d245341dd713c161a7a91f47f0d540771cd7070dd7ed75cb61a0",
+    "size": 3533
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/components/WorkspaceDialogs.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/components/WorkspaceDialogs.tsx",
+    "sha256": "de2c5b2472953ea25f2e292c4b6c2ef3ac11a56691e439ebf3ae1460436c0ace",
+    "size": 6163
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/domain/demo.ts",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/domain/demo.ts",
+    "sha256": "74189a75f20555632597cbb14c458e91adc5ba1632ea095459af11921329b1b8",
+    "size": 3905
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/domain/files.ts",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/domain/files.ts",
+    "sha256": "5821dab2e9066ddc9909e2556c1c8832adf8b833f94efc98949a4674975a9f6b",
+    "size": 2472
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/domain/ledger.ts",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/domain/ledger.ts",
+    "sha256": "e0d87c08d65ce500bea8bc0b257cde0f50cd6b4119828b84f65700170294eb72",
+    "size": 10030
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/domain/model.ts",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/domain/model.ts",
+    "sha256": "8216863be96edbcad12b2c78431981f1af103992e7f5c0e2d18ed59a1545d543",
+    "size": 4373
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/domain/storage.ts",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/domain/storage.ts",
+    "sha256": "ef71e06c83cf7d853e604e0446b5f7e20483a9d517cabb0ef4c27a5633b477c7",
+    "size": 3010
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/screens/Analysis.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/screens/Analysis.tsx",
+    "sha256": "d8e01a82e5565e6a058253737f1a1d3cb2e4d9cc58fd5ae374ebdcfa3c22ab6f",
+    "size": 3089
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/screens/Data.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/screens/Data.tsx",
+    "sha256": "a745d0a76199b1257ba05ef1b97ad41e5ad8524cb26926412bfef91593642994",
+    "size": 5267
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/src/screens/Ledger.tsx",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/src/screens/Ledger.tsx",
+    "sha256": "ab57bd9ebfb9229134e1d8ecb712ca62008e1f3231abd921cf6a83db1b313ef5",
+    "size": 5775
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-baseline/tests/ledger.test.mjs",
+    "archive": "Folio-本地投资组合.zip",
+    "archive_entry": "Folio/tests/ledger.test.mjs",
+    "sha256": "b0215de75211b60a49ec13e3b5c2199232e2b8de7ffeecd5943402a3162f3aec",
+    "size": 5114
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/.gitignore",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/.gitignore",
+    "sha256": "295aa1f18923880afebb2e08aa70a8c4f285cc52baea238b8d2864d10e45d825",
+    "size": 20
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/启动 Folio.cmd",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/启动 Folio.cmd",
+    "sha256": "b633942ff0467dcd4225d0d6ba8f9709cd7555175ca94cba4f98c64dc5286543",
+    "size": 354
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/index.html",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/index.html",
+    "sha256": "a1c8e0cf9774ffa74da84ed03e341cfa08d42789c5d9db08b10f7702ad844e98",
+    "size": 572
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/package-lock.json",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/package-lock.json",
+    "sha256": "8999999c218a01fa751bf2b4c9ed3cff5e7677f668390bbc49bf38c11cf83d41",
+    "size": 62637
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/package.json",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/package.json",
+    "sha256": "0198f8328ecb6172098d57f9e4159bf9d0bc3a5c0fa38c34e27034195d532f9c",
+    "size": 650
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/public/favicon.svg",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/public/favicon.svg",
+    "sha256": "cb8e37badcca2a7dbd63accb1daee7d3f777dbe0437527b34eaae41184e2e315",
+    "size": 217
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/public/folio-logo.png",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/public/folio-logo.png",
+    "sha256": "ef000799d1a91caff6b1f0b2e47f070522d8d14d8e85f09f3334c27cdf72cc75",
+    "size": 22271
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/public/marks/apple.svg",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/public/marks/apple.svg",
+    "sha256": "2a1509dccd25e6d2bc7a11a8e52941077e1a48555e192ce638699b9f083c2a7c",
+    "size": 650
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/public/marks/bitcoin.svg",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/public/marks/bitcoin.svg",
+    "sha256": "9c1547b0246bd3e83b4ade35132279ab12d0388ae3f9f436dc6a3a9e29e68e9b",
+    "size": 908
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/public/marks/ethereum.svg",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/public/marks/ethereum.svg",
+    "sha256": "0ba6a9ca2c62e9a0c7f61b3053a9065cd8b48f1f35cd782edd1f7e49b1d729c2",
+    "size": 228
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/public/marks/nvidia.svg",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/public/marks/nvidia.svg",
+    "sha256": "b0e4cfc12712c840d4d630c9a717200fbd09aeeadbd3faeac13bda2e2ed050b0",
+    "size": 881
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/README.md",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/README.md",
+    "sha256": "574e10113ee68b758fc06bd7609a3ad4d548a11cc3906d7bdafad919e5da3ca4",
+    "size": 3824
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/App.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/App.tsx",
+    "sha256": "a33feac3aa98a9c390365eb241784e54f7a17f557a381b4b194b9e01c37d2f5b",
+    "size": 13882
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Charts.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Charts.tsx",
+    "sha256": "fd27b46e8496ab7fe81762146550f945145c2f5136a71fbbc0b6fa44976923e5",
+    "size": 11316
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Editors.css",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Editors.css",
+    "sha256": "0ebbc1b6effd466869c19f3bdd2b990a8665833d4e653190c9c089c9bd185223",
+    "size": 7637
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Editors.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Editors.tsx",
+    "sha256": "cc7d7da721f9b193294b54dea9e26177fc57932be21c76e25d5a53b9e2db8a98",
+    "size": 23882
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Positions.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Positions.tsx",
+    "sha256": "13aacfe1034bca04f5da8f1e27617ebaa87a6dde892d18c6c385443c38464cbb",
+    "size": 16119
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Primitives.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Primitives.tsx",
+    "sha256": "dd253777ba0229bf7ce8d433bda80d2a7449cbd1846dc7bcbde86950bfe2e17a",
+    "size": 2598
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Settings.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Settings.tsx",
+    "sha256": "3acabbeb008f149b76fe93b79b0d68efe6a40a0e9b74cf5a4630b0aa02732904",
+    "size": 11596
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Shell.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Shell.tsx",
+    "sha256": "2bd9e0b1e5d2cf6be8a6fcbdb9930cac7a95e4a8c7712ceca1c10082996d0623",
+    "size": 8624
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/components/Transactions.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/components/Transactions.tsx",
+    "sha256": "06a588965db93d349ceb204ea2b5a05af636590787d7224d1d1add9b8b1f27d0",
+    "size": 7322
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/core/ledger.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/core/ledger.ts",
+    "sha256": "8dbcd038bad654e7ad669eb9a01791a0e08a13ac6364ed78b198cb2f24b5c6bd",
+    "size": 14368
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/core/presentation.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/core/presentation.ts",
+    "sha256": "1e8805ce7f008f8747541dabe96bb5b8aa91192785b17fb7b988c8f5568f024e",
+    "size": 4114
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/core/seed.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/core/seed.ts",
+    "sha256": "948982cbf015d93a1498f20a1e6f706faff81245b8d44ebae08526189673af55",
+    "size": 6728
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/core/storage.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/core/storage.ts",
+    "sha256": "bcacfe1e15a5434d21cf89418c178d6aa0c69edd92824184a8099ca8e9236262",
+    "size": 9970
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/main.tsx",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/main.tsx",
+    "sha256": "cad5743522784b6a77ed6e8f15879af9a4234b71f23b3cbbd2c5b52682663942",
+    "size": 4086
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/src/styles.css",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/src/styles.css",
+    "sha256": "809d55b1330573522b07f92861097a0fc933b911ce8cede7470ba3a090f1bbd4",
+    "size": 38820
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/start.mjs",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/start.mjs",
+    "sha256": "5f0a20d3d31ff258378cfcb1ef7c1352291f65b2581f08ad29208e846e33573c",
+    "size": 6500
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/tests/ledger.test.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/tests/ledger.test.ts",
+    "sha256": "e9cdfff1e2ef555f2a098e8a09ce7be967266f96148c98c31626e007f84c618b",
+    "size": 7531
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/tests/storage.test.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/tests/storage.test.ts",
+    "sha256": "a9de9ade84b6d7e0df3a5feabfd994ccda3045fe86e3f0ce80c0a4332da15a6d",
+    "size": 2171
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/THIRD-PARTY-NOTICES.txt",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/THIRD-PARTY-NOTICES.txt",
+    "sha256": "6ea90dba78777ef7268aed24cc680737f5d1c4d50919e2a492105e7197a41df1",
+    "size": 16461
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/tsconfig.json",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/tsconfig.json",
+    "sha256": "e1e86ad45733cf9b2820d2009beb7cb4f3975e462d904715cfc9f515e6809bd5",
+    "size": 422
+  },
+  {
+    "path": "results/002-portfolio/submissions/codex-enhanced/vite.config.ts",
+    "archive": "Folio-个人投资组合.zip",
+    "archive_entry": "Folio/vite.config.ts",
+    "sha256": "62aa234ba18a0d4d16b5dec18247ffe9a38c4531f20a7b9b6551f73089e2dc14",
+    "size": 241
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/index.html",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/index.html",
+    "sha256": "558a77c9a6dc6863d6d37578c556124bd83da20c5c0befbd80bc7ff697bc8b00",
+    "size": 850
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/package-lock.json",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/package-lock.json",
+    "sha256": "bf1ce66794f9e965a03f08ab55e38b0497105b456927ae4d41afd266f78c090f",
+    "size": 177942
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/package.json",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/package.json",
+    "sha256": "ba3dc8d27ce45fa53f25fc415c38bb82d2a40b30f45323b97a975c1891faf0ae",
+    "size": 1009
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/README.md",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/README.md",
+    "sha256": "5b7d78d955b3c8f3e258e066f0ba7ec4616abdcfbd756e9be436471dcbe0e461",
+    "size": 3365
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/start-foliodesk.bat",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/start-foliodesk.bat",
+    "sha256": "148edd93d9234531d9bb9e6a58be16016ab31fe098e0738c7b2be3ffe18da303",
+    "size": 579
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/tsconfig.json",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/tsconfig.json",
+    "sha256": "664ea81cd3c8306e1f2481a34c4c4c2ca294c37f6c46525543f14d214200fbff",
+    "size": 528
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/tsconfig.server.json",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/tsconfig.server.json",
+    "sha256": "a01c1bb9cc5a63116cac6a38bbcb29a68abb1ddfaa90734f0a3c2ea888f777db",
+    "size": 368
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/vite.config.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/vite.config.ts",
+    "sha256": "cab1ec2cf609170ce9b4cb2543fd8885e423582b16edc1842a3c8b06ddfbb517",
+    "size": 402
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/vitest.config.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/vitest.config.ts",
+    "sha256": "02c0f2b465665ce44fb207ff33d67bd73eccb1614b7a673adf54314317d98148",
+    "size": 182
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/server/analytics.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/server/analytics.ts",
+    "sha256": "211965f9c44ecc63ff119b460f6578a260168fa358be86ecf61a3ab0756f1550",
+    "size": 8040
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/server/db.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/server/db.ts",
+    "sha256": "8fa7c79baf7adbe12df405eb33e5de2385cc3fb77aa9c9c05e4e66ce582a095e",
+    "size": 4288
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/server/index.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/server/index.ts",
+    "sha256": "5fbdb795197c9f367261c41931b3abc2e5ba6a11e2ea9030b2d9fa267a6b8090",
+    "size": 402
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/server/quotes.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/server/quotes.ts",
+    "sha256": "879d87527e01d006597daf97350a530ff9ac8a98b0f2da5a9f0063d55dcdf437",
+    "size": 4310
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/server/routes.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/server/routes.ts",
+    "sha256": "86794369d4b5ac9c36fdf3ca0801ee76b75cad8fcf9b9e9974a2efb2fd18935d",
+    "size": 31433
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/server/seed.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/server/seed.ts",
+    "sha256": "2ad3790280bf2928157c52dc7ba9ca86355f7e379a246fddfb3a48af6f95bbd7",
+    "size": 25008
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/types.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/types.ts",
+    "sha256": "c94906bfe6e2c9f4cd9b9a38f531f57eb9c9fd285316860c6db065e57d565a59",
+    "size": 7201
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/csv.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/csv.ts",
+    "sha256": "ed873c187a877a6e6fb500b63cddd7629a901941bb4c6f1d60fc895cef9cf459",
+    "size": 6242
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/fx.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/fx.ts",
+    "sha256": "d0ca05570d8640500a318854fdac8717a275a9bf4b0a2d9325fdc8925d7cc986",
+    "size": 1368
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/index.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/index.ts",
+    "sha256": "0185cc2892547e28b9c9dd2989fc3c862d4fe2790599384cb6b0aef6c6c0262a",
+    "size": 177
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/metrics.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/metrics.ts",
+    "sha256": "9561ec15ebfa08958955fe3073ab64453334ac56d9eeef8ccad65ace3672f8e6",
+    "size": 25549
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/positions.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/positions.ts",
+    "sha256": "b4b492d325298aa87e7189fbb0fd833f118ee748a058df9055d823f564773a36",
+    "size": 14508
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/rebalance.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/rebalance.ts",
+    "sha256": "0d2b8c002f1b1817a557e5ffc254c2fe713219e8d9bcc9910f224127160c2c5f",
+    "size": 5955
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/shared/finance/simulator.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/shared/finance/simulator.ts",
+    "sha256": "d383b3c814bf585db6951aa3ed3863e7f551a86d33845a9f28165e76e436f5a1",
+    "size": 5250
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/App.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/App.tsx",
+    "sha256": "9e18884892e3e7f263d87e164150f6c24e25ffcb87c297bbde6a1a69ffa63c32",
+    "size": 4360
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/index.css",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/index.css",
+    "sha256": "c28db66238b542d6a68d5cb80c5131c472e21594146fb2b6557cbb3538e0856a",
+    "size": 869
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/main.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/main.tsx",
+    "sha256": "79faf095f462c11b5dc445dac9043c06809247d25c47f6693fccd656d1a1d35a",
+    "size": 240
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/charts/AllocationChart.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/charts/AllocationChart.tsx",
+    "sha256": "df500bc073297137ebd7555f6801818c71f5a83a09196e9f89fb7a26dae1f163",
+    "size": 4229
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/charts/AnalyticsCharts.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/charts/AnalyticsCharts.tsx",
+    "sha256": "41ccc347ad9d26f873c376d3439b62958f649c672d337e315bd83c84a34ba94c",
+    "size": 9192
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/charts/PerformanceChart.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/charts/PerformanceChart.tsx",
+    "sha256": "9a3720b367055704c6c8254e0b97b40f4f19e81faaec7641d0792125c6f4d806",
+    "size": 8345
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/holdings/PositionDetailDrawer.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/holdings/PositionDetailDrawer.tsx",
+    "sha256": "96414c337839acd1d35dea46ff45362920303e7ed9a36c7229d7a051f7318309",
+    "size": 12724
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/layout/Sidebar.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/layout/Sidebar.tsx",
+    "sha256": "c5bd046d08eb63a324df23ed8cb5913fc59b1fbb224bc456bf77b634ee1e1acc",
+    "size": 7822
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/layout/TopBar.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/layout/TopBar.tsx",
+    "sha256": "aab332accaaaaa8ed7becfffc88096bea92820825e022f0bd23d80767d63304b",
+    "size": 6200
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/modals/BatchPriceModal.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/modals/BatchPriceModal.tsx",
+    "sha256": "619827c20543e16f014281108e8141ea605bd7312c2854862a03e737d88b88b4",
+    "size": 7551
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/modals/CsvImportModal.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/modals/CsvImportModal.tsx",
+    "sha256": "cc23b2cbc03c39adccd345d183e84ca6ed2e4fc5f788d5354c8e93601b5d5bcd",
+    "size": 7498
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/modals/PortfolioModal.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/modals/PortfolioModal.tsx",
+    "sha256": "7cfb6569d24f007bf584d234b76fafdabb0e6347a20e8cccf580ad97e1cf976f",
+    "size": 7259
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/modals/TransactionModal.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/modals/TransactionModal.tsx",
+    "sha256": "8ed8e45744aea0408b5580d1297e8ad1e5d1198ad2d48197b8e3bbba866a5a6f",
+    "size": 21125
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/components/ui/ModalShell.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/components/ui/ModalShell.tsx",
+    "sha256": "12c70090e1657fd63f9bea32c063a692d2f9694c02df3bee2b1f3c3bc4eca34a",
+    "size": 3009
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/context/PortfolioContext.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/context/PortfolioContext.tsx",
+    "sha256": "f7acc5bbb840503483042b5d08bbac05fc8a893da6c9946ce6aced7292c04d99",
+    "size": 7252
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/lib/api.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/lib/api.ts",
+    "sha256": "b4cdb7efd376d2fbdccddfb549bda9e7d5ec06f6026b44cd0a04b77c18e0d6bd",
+    "size": 4987
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/lib/format.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/lib/format.ts",
+    "sha256": "93f13122b3dacd819dc9e3588d5155775a278cc7b1f2a2a873594bf70773dd54",
+    "size": 5255
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/AnalyticsPage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/AnalyticsPage.tsx",
+    "sha256": "fb9d34169b31589f2246e47bf607cf71c8cf0589bff5eeb2e822bf1506644d2e",
+    "size": 5716
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/DashboardPage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/DashboardPage.tsx",
+    "sha256": "8c316a4ab0a8e8a9dd8c9972d07881230457125ef045b6ebd74432a4c6276ec5",
+    "size": 15445
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/HoldingsPage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/HoldingsPage.tsx",
+    "sha256": "cf10342fae46a36d66aa281ac8f5355c0065b1f40e7ae76e52ad24e97dc9557d",
+    "size": 17471
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/RebalancePage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/RebalancePage.tsx",
+    "sha256": "0c30c5b5327911fa9d3abc45d2a5bb51badd3da072d707570be35c1dfab7c7be",
+    "size": 18694
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/SettingsPage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/SettingsPage.tsx",
+    "sha256": "464d9a7b7d85bb401e6c446acc62c4a109ed1489c37e22ec94772a5d6f1f3510",
+    "size": 14913
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/TransactionsPage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/TransactionsPage.tsx",
+    "sha256": "cdd2d53f6e5031aa4182572c5210ed646415cf86a35aaa199f2283ac7b4872f6",
+    "size": 14174
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/src/pages/WatchlistSimulatorPage.tsx",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/src/pages/WatchlistSimulatorPage.tsx",
+    "sha256": "aca26c6ea06e1ded7cdf9e228cdb6801d6174369db4611208e1193f3795343af",
+    "size": 26855
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/tests/api.test.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/tests/api.test.ts",
+    "sha256": "e683680d183a62fd3ec6de18682ca1b36d07c7feab2759d5b5a3efea2b32bad2",
+    "size": 5140
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-baseline/tests/finance.test.ts",
+    "archive": "foliodesk.zip",
+    "archive_entry": "foliodesk/tests/finance.test.ts",
+    "sha256": "2faeb2f331e3cfad79c2bfa9e43106f88b56099e3f289b2962b7b1fb01b9be49",
+    "size": 11121
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/index.html",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/index.html",
+    "sha256": "8be70bee435dd20bbf7a2c799f1ecfa3969033ab7499005128146fcfa5f44a47",
+    "size": 664
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/package-lock.json",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/package-lock.json",
+    "sha256": "05da536fafd887dc5f8f8a341e5bed2a67ed06064121046375b48f3339a1b192",
+    "size": 145035
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/package.json",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/package.json",
+    "sha256": "597855c1410488c3318b38abd9c162e254f9bd1ca2fe00469e44c11325b5dba4",
+    "size": 929
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/README.md",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/README.md",
+    "sha256": "9d5ec907cccc62e19133a76000702f92f5aaf17d973dcfda8219b69d415eb7f5",
+    "size": 1913
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/tsconfig.json",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/tsconfig.json",
+    "sha256": "b032cb3d17be1ecf3b9abc3a21711bdf7596ce7512f5db5cd7e54a84ac0849b6",
+    "size": 619
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/tsconfig.server.json",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/tsconfig.server.json",
+    "sha256": "0b10ed623eec99599d2290239538d7972acb88234b97e128092c825d529547a7",
+    "size": 382
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/vite.config.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/vite.config.ts",
+    "sha256": "73238668e64560e704ed4a32b496dfc3e23518606110ada7332b405ae98499b7",
+    "size": 570
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/server/analyticsService.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/server/analyticsService.ts",
+    "sha256": "191b2e349372c8f3f79cacf2f86e54f2d170341bb76bdadca23518a0b0793f5d",
+    "size": 18795
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/server/db.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/server/db.ts",
+    "sha256": "6c79ffa3356c1596204063a4abbc85394e902a3a6bbeaa1140903155446e195f",
+    "size": 3440
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/server/index.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/server/index.ts",
+    "sha256": "6eda14db2b21e77049537f5e3b222c7d8b6abfcc110ffb6bd4af1f317379d67b",
+    "size": 9699
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/server/quoteService.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/server/quoteService.ts",
+    "sha256": "0fa33c2d7b4dd0651794566b2df0fb7ac531eff1339b8e88783ad1a3950d4f2f",
+    "size": 4290
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/server/repository.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/server/repository.ts",
+    "sha256": "364b15a0c5dfce643ec8c716d5c3fd7e92e9c123b0e30921c202616355dc803f",
+    "size": 25328
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/server/seed.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/server/seed.ts",
+    "sha256": "0d880cb58da52094ea527fc8ad98d6a063b969b81d73f40fd31ad9721993d2da",
+    "size": 22236
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/shared/finance.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/shared/finance.ts",
+    "sha256": "986a426d0cc65c6638bde2d2b2a1b74c0222d817d0f7a1f7d0c23534d9c00c66",
+    "size": 19199
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/shared/types.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/shared/types.ts",
+    "sha256": "5f939980e8e205a665b1814e455f0e34f6de648769037dcfb4cd9ca4f526fcd7",
+    "size": 5565
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/App.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/App.tsx",
+    "sha256": "98c08223dfac0b8275a20194573ce1f7860d3d2dc80209ee1395d6e36b67d1f9",
+    "size": 14900
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/index.css",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/index.css",
+    "sha256": "9c1940db0a4098f18641e6555e72d230e2a8fbe04248ce714a3595cfab38d21c",
+    "size": 5927
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/main.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/main.tsx",
+    "sha256": "79faf095f462c11b5dc445dac9043c06809247d25c47f6693fccd656d1a1d35a",
+    "size": 240
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/AssetDetailDrawer.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/AssetDetailDrawer.tsx",
+    "sha256": "91f3453f69e9ddd76937f6ee227da262a6eb66e9c6c3e9719bfb53e88846216b",
+    "size": 9307
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/Header.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/Header.tsx",
+    "sha256": "ea4480f2312bd1fcb69f384130dc39c2ae29f8aa5c749838dfda0ad67aae48b3",
+    "size": 8114
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/ImportCsvModal.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/ImportCsvModal.tsx",
+    "sha256": "51ce006a5ace7516ada0e81fec6b69a9cf1b0b14fbdf66d4b6e4858805f6f835",
+    "size": 6581
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/QuoteUpdateModal.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/QuoteUpdateModal.tsx",
+    "sha256": "3c99daa4bc18a4585d61b43690258d9db7f5e14ed36823f755c1833d0d1d9761",
+    "size": 6285
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/SettingsModal.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/SettingsModal.tsx",
+    "sha256": "01474ceeba96cb99e165b11bf66fdfcea4c561c4d70f32ed77c8d1ecc714837b",
+    "size": 16769
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/TransactionModal.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/TransactionModal.tsx",
+    "sha256": "85b7f3ee4268c929b301779368c4c49c46b01a16d0566eef6ef7d8143cd8fb55",
+    "size": 15355
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/AllocationDonut.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/AllocationDonut.tsx",
+    "sha256": "b68d071aca57738105b843f951ae94386fffa453ea7d7ab5b0922e700a6ebb8c",
+    "size": 5141
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/AttributionBarChart.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/AttributionBarChart.tsx",
+    "sha256": "f8e62dc213e1d1b02c39bc85e47917b5da1f953b8e122eabd0678fa3353553ca",
+    "size": 3038
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/CashflowBarChart.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/CashflowBarChart.tsx",
+    "sha256": "3e722d4c1b179db9c084b64666c27afa82d6fb5c8ffd451cc2f1079234e503d2",
+    "size": 5340
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/CorrelationHeatmap.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/CorrelationHeatmap.tsx",
+    "sha256": "77b2db9202925facfebca30198a715632cbd0c37e6cb693307a6926a075fd3a6",
+    "size": 4132
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/DrawdownChart.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/DrawdownChart.tsx",
+    "sha256": "223508c50bb3c194ed31dc946c17eac4385f2e2c68e0e4c4f244f8e107b98879",
+    "size": 5217
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/MiniPriceChart.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/MiniPriceChart.tsx",
+    "sha256": "b4e1bb1004a16e90c15050ac2780b5e2318a599f482108f73110ec2f96a35564",
+    "size": 3337
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/components/charts/PerformanceChart.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/components/charts/PerformanceChart.tsx",
+    "sha256": "8e2131f6342c2d9184402613732f14378066132107c460a672839fc0142d5a25",
+    "size": 9901
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/lib/api.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/lib/api.ts",
+    "sha256": "ede3a8fe95e1b41e3667d3488f245ec33ab0ee3374c8b9d647551282650fc52b",
+    "size": 4821
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/lib/csv.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/lib/csv.ts",
+    "sha256": "d75161df476f105b4accc5f8170edb423fb85373d51c52ed1109c942a0525298",
+    "size": 5622
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/lib/format.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/lib/format.ts",
+    "sha256": "c5ab08b672521a5b22d3052bbc64a0b048befd5eae6059d5b0ca0744f5b72c7b",
+    "size": 3258
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/views/HoldingsView.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/views/HoldingsView.tsx",
+    "sha256": "93b314a3d0c634a43ea51de81ebec2af7298bf7b1e8cbca6fb57d2c9ed72acdc",
+    "size": 13934
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/views/OverviewView.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/views/OverviewView.tsx",
+    "sha256": "0bdc50a9ecc6615317c04ddb1ba2318f1ff25de895d1a22e04c41ec0c5d578ff",
+    "size": 16239
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/views/RebalanceView.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/views/RebalanceView.tsx",
+    "sha256": "3f9dc54fc3feae35380c7e5993f1c460b56ad086c7f01b483d0d7f7e488bdb6f",
+    "size": 16522
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/views/RiskView.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/views/RiskView.tsx",
+    "sha256": "ab9a4a1a402a32c85ea1fd3d504d6997b66db48d7489a02e8923aa3d3ae35382",
+    "size": 10459
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/src/views/TransactionsView.tsx",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/src/views/TransactionsView.tsx",
+    "sha256": "6dfca2db67164bad38c9228cb1aaf86cb998085d74b2943989ab3cd24a534966",
+    "size": 11861
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/tests/api.test.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/tests/api.test.ts",
+    "sha256": "766395fe5c766afd0b563b6ab63ff22f9e5abfe8b1947fc8efbc6b152dbdf420",
+    "size": 5554
+  },
+  {
+    "path": "results/002-portfolio/submissions/antigravity-demolab/tests/finance.test.ts",
+    "archive": "hengce-portfolio.zip",
+    "archive_entry": "hengce-portfolio/tests/finance.test.ts",
+    "sha256": "b7b1e9977defae6c805f41f1e8a28e8164f620848f762d811c239b501c8aaae4",
+    "size": 9539
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/index.html",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "index.html",
+    "sha256": "925f34b61c24fa9bfc6cc872808f8234b9529dd37223f0a6682290445f70dc84",
+    "size": 643
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/package-lock.json",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "package-lock.json",
+    "sha256": "e061a32f22c2f749960cc5dfe95823eff1251e30629ea793586b269967f16a0a",
+    "size": 62215
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/package.json",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "package.json",
+    "sha256": "35f7377c425bfefbb58f3aa9f1ba3d7719c3cf1768f6de9ca9add35d484f2ace",
+    "size": 493
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/tsconfig.json",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "tsconfig.json",
+    "sha256": "1103540815beff5bd5ee7c657bdf30c87f5692de58bd983721bcd4f088207887",
+    "size": 508
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/vite.config.ts",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "vite.config.ts",
+    "sha256": "0709465427668ae85ef999f63762d7a06fd92962363fe8cc142ad656d3548115",
+    "size": 136
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/App.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/App.tsx",
+    "sha256": "9af858385a1f8b344a5daed351d9147cdbe349b34022eea28b53c3d64a7cbc53",
+    "size": 2541
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/main.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/main.tsx",
+    "sha256": "f3005cb5181dbb5b0f970641b9e2317e6fd314ef91ef12e895738520331b62ed",
+    "size": 270
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/CaliberExplorer.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/CaliberExplorer.tsx",
+    "sha256": "aa9d9c0604a5cdfdcd42d96ed481c61aa2589072a1760510be1a634198178d40",
+    "size": 5316
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/CollectionSection.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/CollectionSection.tsx",
+    "sha256": "de8ebd5422a77153af8c8b7b52259116af3f21942e7139902e85b51c09cadc66",
+    "size": 8751
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/CompareDrawer.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/CompareDrawer.tsx",
+    "sha256": "58bba776037a1a3cc191d1ee3d238fde020f6a0f8d9d8937744f2ade2e94bb1a",
+    "size": 5636
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/CraftPlates.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/CraftPlates.tsx",
+    "sha256": "00dd649185728d9cdbf559bc5cc1d2284f7035ed7fc0c8b2d6f6bb71845ac6a6",
+    "size": 7895
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/Footer.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/Footer.tsx",
+    "sha256": "1dcdfbe4525d6b6c33c579c740ead3505f0a228a667b1f42a8e00e043d2da29e",
+    "size": 1303
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/Header.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/Header.tsx",
+    "sha256": "dd4720880d127f6f06a7811b9b6499ed105bdfd30baf69978a2efed6986f7d7c",
+    "size": 2171
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/HeroSection.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/HeroSection.tsx",
+    "sha256": "7bdc8c48039f3292ef3aa84b460dcb6c9e32e4324f29a7fd57aab85aedb234c2",
+    "size": 4033
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/HorologyStudio.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/HorologyStudio.tsx",
+    "sha256": "f30e728f6a64c9aa5d499785b339b53a0653a42144b09abf4e93de7645cfc85f",
+    "size": 14615
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/PrivateSalonSection.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/PrivateSalonSection.tsx",
+    "sha256": "19027e2162601919de955365ac33c93fc7270b2ebfa00720576902b7cae6102d",
+    "size": 10421
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/SavoirFaireSection.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/SavoirFaireSection.tsx",
+    "sha256": "5dab8e9a050fb56061dfc5876e27699fc0544d35eb239e0b055f651cabd90bea",
+    "size": 1267
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/components/TimepieceModal.tsx",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/components/TimepieceModal.tsx",
+    "sha256": "17dfb9a39bbc506be7725a06b99b43ad89f95fd189ecc4d3e2cb522b8ee57ce4",
+    "size": 11641
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/data/timepieces.ts",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/data/timepieces.ts",
+    "sha256": "6b20b82dcf7f8a2b45ad3dcab3249e7efad22aa6d89acfec8baa86002799c611",
+    "size": 14330
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/styles/main.css",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/styles/main.css",
+    "sha256": "29f9836bb993f7013a684d9ec0b8f5508cc06dec216f4860aadd93eea1ef58ab",
+    "size": 26427
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/styles/tokens.css",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/styles/tokens.css",
+    "sha256": "31f3d0480e94d227699a406406f3ab5c6d0858c3de467c3db6b9ff0cdbd8c0f0",
+    "size": 1760
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/utils/caliberRenderer.ts",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/utils/caliberRenderer.ts",
+    "sha256": "bd7f4b394f0cbb8746574fc432dd8aef5a967b156eb799ebd324cc2ff5fbf9aa",
+    "size": 8474
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/utils/tickSound.ts",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/utils/tickSound.ts",
+    "sha256": "a58fb5b24ab90717ee7804c23d5d1eea52c2883f39feacae09f5147a7a70eff6",
+    "size": 2135
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-demolab/src/utils/watchRenderer.ts",
+    "archive": "rochemont-horlogerie.zip",
+    "archive_entry": "src/utils/watchRenderer.ts",
+    "sha256": "e26745eff35ec25a9ed35bb8b9c625d1da30c03a78be6bb83fadc73acd222aca",
+    "size": 38160
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/index.html",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/index.html",
+    "sha256": "ce7214e30085bbedb4689529385dd7c5f82c26683914b5228ac2c588c0d941d7",
+    "size": 954
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/package-lock.json",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/package-lock.json",
+    "sha256": "f559cc687f80837808c517401fbe18473f8df41a54420567e8257de61dc0b2ba",
+    "size": 85890
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/package.json",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/package.json",
+    "sha256": "57be5327c4a977015ef461c2ed11da99d9ca32de31c5c632183b2d38efa26dd1",
+    "size": 557
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/tsconfig.app.json",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/tsconfig.app.json",
+    "sha256": "d9729f1f3681a1c92b37c341d31c8d4c62f86e66021d71ab2713ad2934ff8b96",
+    "size": 509
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/tsconfig.json",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/tsconfig.json",
+    "sha256": "63f8a635ab43c96a202135ba7f4c46a50338620adbfbdb0767d2ed3032cadfa3",
+    "size": 79
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/vite.config.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/vite.config.ts",
+    "sha256": "7b2f3df3a3c90bec9f60a7eeb43d316fda4646976376bba81a90e9ba340292c0",
+    "size": 192
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/atelier-craft.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/atelier-craft.jpg",
+    "sha256": "51f37897a9d0d5b97749f1452c9e42ae6cffa1e0e2dea6d3f7338e579081ae15",
+    "size": 809907
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/hero-chronographe.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/hero-chronographe.jpg",
+    "sha256": "7c6cc2ab83a661bb3253b060ac377070711167d52c4fe7d8a6543b068745f25a",
+    "size": 616030
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/watch-celeste.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/watch-celeste.jpg",
+    "sha256": "75274eeab6d93e169998b2061271750d6e1eaaf81db08178b8446609e04ae1bd",
+    "size": 740233
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/watch-chronometre.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/watch-chronometre.jpg",
+    "sha256": "82c8166450eec967dd36adf67f38636ef6a6440606d85c8d87b1a27d8f1f14bb",
+    "size": 651370
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/watch-lumiere.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/watch-lumiere.jpg",
+    "sha256": "342e2697016a1d979042db04dd4f5e9cf6c283d9b7796dfe37dc63bd8da05b2c",
+    "size": 761460
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/watch-nocturne.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/watch-nocturne.jpg",
+    "sha256": "f49ff2f0f49e501b0e80b1b7bbd0677a272170a58d74d41d6bc3fa6e2a49471f",
+    "size": 450479
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/watch-regatta.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/watch-regatta.jpg",
+    "sha256": "facd3dfb7145d276faf73b5cb4ae7f44ffdc2dd55ef19929a284af1c9ff0cdf6",
+    "size": 646587
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/public/images/watch-souverain.jpg",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/public/images/watch-souverain.jpg",
+    "sha256": "fcc5be63d455e3413c7411d940f56ecb0b54142127be5c323bab715a3c925615",
+    "size": 709683
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/App.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/App.tsx",
+    "sha256": "15251aa8b793f887309f0e263c80e3933cb2fc7c0e8546375c438850c9cffee1",
+    "size": 7043
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/index.css",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/index.css",
+    "sha256": "eb5452fb21cd702e59647e5e1403696930df34e336a5426102a6c2b40b2c653b",
+    "size": 2135
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/main.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/main.tsx",
+    "sha256": "a7a7286b966c4934d00cd83fc884caebdb3e3cd29ee35eb325c0d0eff562e529",
+    "size": 234
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/AppointmentModal.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/AppointmentModal.tsx",
+    "sha256": "5b1c97e887ef7efeea15f754dd4aaf70ec4d62ccfc9ff617d63754763a1db948",
+    "size": 11614
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/BespokeAtelier.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/BespokeAtelier.tsx",
+    "sha256": "ac0e22b886306ec74e6d98c6c17ad820bb953227888159b0862d3ac0fbdcd066",
+    "size": 19155
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/BespokeWatchRenderer.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/BespokeWatchRenderer.tsx",
+    "sha256": "52552e252fed3e1eb289ce12f8cd2ba62f7235226de9c273b94ebdf34f85692d",
+    "size": 16236
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/BoutiquesSection.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/BoutiquesSection.tsx",
+    "sha256": "4ac0a9f83b84f3055061f9a10f90e99e3e2e916147523e0bb79a1afdaf125206",
+    "size": 17170
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/CalibreCanvas.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/CalibreCanvas.tsx",
+    "sha256": "5e6c9f223f6a1030ca3ca6082c2029050a4eb51a73a5609643ebc913387c539d",
+    "size": 16685
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/CalibreExplorer.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/CalibreExplorer.tsx",
+    "sha256": "16c62d43a83fea9df3c58930ccb45ab98dc0872269a9af9e512481dd1ad19031",
+    "size": 15763
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/CollectionSection.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/CollectionSection.tsx",
+    "sha256": "c75743e190604de6b2194a210d7237239e5c852cda78dd3de565aee90bacf132",
+    "size": 8129
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/CompareDrawer.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/CompareDrawer.tsx",
+    "sha256": "6724c5b8498e55dfc918775ba614e299d4984b000d4111a1419cdf8cb7b677e5",
+    "size": 9784
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/Footer.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/Footer.tsx",
+    "sha256": "b07062bc6338d5f1b54890b47563c41e21fe26103b435cf6e0a277206e46c8ca",
+    "size": 5799
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/HeroSection.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/HeroSection.tsx",
+    "sha256": "dee2fa587f300bc6b1a99e32c24b4ea948ed8a0f25d1caa1ec1f65e1f60ce7f4",
+    "size": 6943
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/Navbar.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/Navbar.tsx",
+    "sha256": "666febbef0aa56dcd25a693c13f834dafbfcce17a91169a820e662970fb8a41e",
+    "size": 9189
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/SavoirFaireSection.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/SavoirFaireSection.tsx",
+    "sha256": "757f84487c5f1cb9d994e4b2c48fb4928133a8de06ca5945a24212d2c4776b9c",
+    "size": 11224
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/TimepieceDetailModal.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/TimepieceDetailModal.tsx",
+    "sha256": "6e3b1950e75accda27a6b3dfbb8619cf93fdb9b6f59612080822aa83ea25b34c",
+    "size": 22514
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/components/WatchCard.tsx",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/components/WatchCard.tsx",
+    "sha256": "6d4cdcaa164252769e162a34aa6f8877622ed5dd8e4704b8d8d2dc48219f885b",
+    "size": 6964
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/data/calibre.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/data/calibre.ts",
+    "sha256": "f6e599fb7ed098504ff95c711ba8803fceaf57c35ee1d9d11d261a9df78cbeb0",
+    "size": 7288
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/data/heritage.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/data/heritage.ts",
+    "sha256": "e7380bce02f42c7459c515c2f0fb22620ce25743c77da200b08f945c40507bd2",
+    "size": 11882
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/data/i18n.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/data/i18n.ts",
+    "sha256": "ad95a38448ef9b12ef92881d02ba3d1b26f02fa2a8acc9469ab68da45578509c",
+    "size": 13329
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/data/timepieces.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/data/timepieces.ts",
+    "sha256": "84e28bf20a0c0116041f559ba97d78ea18ee18b2860a581a3ea2f26282c6c903",
+    "size": 13520
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/types/horology.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/types/horology.ts",
+    "sha256": "030aeef3b02542dd3a58694f4e7ad5430294a0ae7b56064084da937c20a5af53",
+    "size": 3523
+  },
+  {
+    "path": "results/003-watch-brand/submissions/antigravity-baseline/src/utils/horologyAudio.ts",
+    "archive": "maison-valencour.zip",
+    "archive_entry": "maison-valencour/src/utils/horologyAudio.ts",
+    "sha256": "8e0769ceefe6b21bb97e928e9ac24ac3e981282dd54c2f83d8eac5f7dfc8c0e1",
+    "size": 7339
+  }
+]
