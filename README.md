@@ -1,33 +1,182 @@
 # Agentic Coding Benchmark
 
-**Personal exploratory evaluation of coding-agent enhancements** — Codex AGENTS.md vs. baseline; Antigravity Gemini DemoLab vs. baseline.
+**Do Agent Skills and Custom Instructions Actually Improve Coding Agents?**
 
-面向真实工程交付的个人探索性横评：三项任务、十份成品。对比的是具体交付，不是厂商官方跑分或统计显著性研究。
+An independent, exploratory benchmark comparing OpenAI Codex with and without custom `AGENTS.md` instructions, and Google Antigravity with and without Gemini DemoLab.
 
-## 当前结果
+English | [简体中文](README.zh-CN.md)
 
-| 任务 | 提示词 | Codex AGENTS.md | Antigravity DemoLab |
+## Overview
+
+Custom instructions and specialised agent skills are increasingly promoted as ways to improve AI-assisted software development. But how much do they actually improve the quality of delivered software?
+
+This project investigates that question through three practical development tasks, ten implementations, and retrospective evaluations of functional correctness, visual design, usability, and engineering reliability.
+
+Rather than relying solely on model benchmarks or vendor-reported performance, this project examines the applications that coding agents actually deliver.
+
+## Experimental Setup
+
+| Configuration | Model / effort | Enhancement |
+|---|---|---|
+| Codex Baseline | GPT-6.2 Astra Max | No additional custom AGENTS.md |
+| Codex Enhanced | GPT-6.2 Astra Max | Custom AGENTS.md |
+| Antigravity Baseline | Neon XHigh | No DemoLab |
+| Antigravity Enhanced | Neon XHigh | Gemini Frontend Design Skill |
+
+These are the intended experimental configurations. The exact runtime configuration, skill activation, and model routing were not independently verified for every implementation.
+
+## Benchmark Results
+
+| Task | Prompt Type | AGENTS.md Effect | DemoLab Effect |
 |---|---|---|---|
-| [01 · Agent Benchmark Studio](results/001-agent-benchmark-studio/README.md) | 详细需求 | 基线与增强均 15/15 功能项；未观察到明显增益 | 两组均 14/15；增强组视觉略有改善，未显示明确功能增益 |
-| [02 · 个人投资组合](results/002-portfolio/README.md) | 一句话 | 两份基础账本表现接近 | 扩展分析各有错误；增强组拦截超卖但收益指标仍有缺陷 |
-| [03 · 高端腕表官网](results/003-watch-brand/README.md) | 一句话 | 未测 | 未调用的 Maison 在整体品牌视觉上更受审查者偏好；调用组有可读性和移动端局部优势 |
+| Agent Benchmark Studio | Detailed requirements | No clear improvement | Modest visual improvement |
+| Personal Portfolio Manager | Single sentence | Comparable core functionality | Mixed results |
+| Luxury Watch Website | Single sentence | Not tested | Baseline preferred overall |
 
-**结论：本次三个探索性案例没有观察到稳定、明显的增强收益。** 这不证明两种增强手段普遍无效，更不能证明 DemoLab 导致退步。一次/组、未独立核实生成配置、缺少完整过程日志以及不同的产品实现范围，均限制因果判断。提前结束倾向和人工接力次数未测得。
+**Across these three exploratory experiments, no consistent or substantial improvement was observed from either enhancement.**
 
-Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报告使用前端 Skill 的设计偏好胜率为 67%（对无 Skill）和 75%（对流行第三方 Skill）。这些是偏好比例，不是质量提升幅度，不是整体工程能力；本项目的任务与评测方法不等价于团队内部评测。
+This does not establish that custom instructions or agent skills are ineffective. It does, however, suggest that their benefits should not be assumed without testing them in the intended development environment.
 
-## 查阅与复现
+## Experiment 01 — Agent Benchmark Studio
 
-- `tasks/`：统一任务文本。
-- `configs/`：此前拟定的增强规则与 Skill 配置说明；不意味着每次生成时均已独立核实生效。
-- `evaluation/`：原计划协议、验收标准；实际完成的检查以各轮结果为准。
-- [`results/submissions.json`](results/submissions.json)：所有十份成品的文件、正确组别、证据 ID 与原 ZIP SHA-256；第二轮以用户最终更正为准。
-- `results/*/submissions/`：保留原始项目源码、依赖锁文件和适用的产品素材；未修改产品代码。为便于归档排除了依赖、构建产物和部分运行时文件。个别原包内的字体二进制未再分发，需从原始 ZIP 恢复（见 `results/omitted-assets.json`）。运行方法以项目自身 README、package.json 为准；并非统一的一键运行器。
-- `results/*/evidence/`：前两轮保留的原始测试证据包。第二轮历史报告的错误分组由该轮 README 明确更正；第三轮原始浏览器证据当前不可用。
-- `results/source-manifest.json`：每个收录项目文件的原始 ZIP 路径和 SHA-256。
+A local web application for recording, comparing, and analysing the performance of AI coding agents.
 
-所有测试数据均为演示或审查用数据。不要将作品直接作为金融决策工具或真实品牌服务部署；已确认的缺陷保留作为实验结果。
+Four implementations were evaluated against the same detailed functional requirements.
 
-## 发布与范围
+| Configuration | Functional Checks Passed | Bundled Tests (Rerun) |
+|---|---:|---:|
+| Codex Baseline | 15/15 | 7/7 |
+| Codex Enhanced | 15/15 | 12/12 |
+| Antigravity Baseline | 14/15 | 7/7 |
+| Antigravity + DemoLab | 14/15 | 9/9 |
 
-本项目是个人评测，不代表 OpenAI、Google 或其他厂商。没有宣称这些生成物及所有第三方素材可无条件公开再授权；发布前需确认素材、依赖及代码许可。建议先使用私有仓库。没有新增统一许可证，也没有发布 GitHub Pages。
+Both Codex implementations demonstrated reliable core functionality and storage error handling.
+
+Both Antigravity implementations incorrectly plotted quality scores below 50. The DemoLab implementation also produced a misleading analytical summary that contradicted the underlying data.
+
+The enhanced configurations did not demonstrate a clear functional advantage. These checklist counts and bundled test counts are not overall quality scores.
+
+[Full results and evidence](results/001-agent-benchmark-studio/README.md)
+
+## Experiment 02 — Personal Portfolio Manager
+
+A deliberately minimal, single-sentence development task, allowing agents to independently determine the application's scope, architecture, functionality, and design.
+
+The two Codex implementations delivered comparatively reliable core accounting functionality. Their differences primarily reflected product design choices rather than a clear improvement attributable to AGENTS.md.
+
+The Antigravity implementations introduced more extensive financial analysis features but also exhibited substantive calculation errors.
+
+- **Without DemoLab:** Selling more shares than were held incorrectly increased portfolio value. Cash withdrawals were also misinterpreted as investment drawdowns.
+- **With DemoLab:** Overselling was prevented, but changing the benchmark display option incorrectly changed the portfolio's own performance metrics. A standalone fee was also omitted from the reported cumulative profit/loss.
+
+This experiment illustrates why feature breadth should not be confused with engineering quality.
+
+[Full results and evidence](results/002-portfolio/README.md)
+
+The round report and submission manifest contain the corrected experimental mapping; the historical evidence package retains the original, incorrectly labelled report.
+
+## Experiment 03 — Luxury Watch Website
+
+A design-intensive task selected to evaluate DemoLab in a setting where its specialised frontend guidance should be particularly relevant.
+
+| Implementation | Configuration |
+|---|---|
+| Rochemont | Antigravity + DemoLab |
+| Maison Valencour | Antigravity without DemoLab |
+
+Both implementations delivered interactive product displays, comparison tools, and watch customisation experiences.
+
+Rochemont demonstrated stronger readability, consistent illustration styles, and some advantages in mobile presentation.
+
+However, Maison Valencour was preferred overall in the visual review. Its product imagery, material representation, and craftsmanship presentation created a more convincing luxury brand experience.
+
+Maison also had identifiable shortcomings, including inconsistent product imagery, mobile image cropping, and misleading storage success notifications.
+
+**In this particular comparison, the implementation generated without DemoLab was more convincing as a luxury brand website.**
+
+[Full results](results/003-watch-brand/README.md)
+
+## Vendor Claims and Independent Observations
+
+The [Gemini DemoLab repository](https://github.com/google-gemini/demolab) reports that:
+
+- Users preferred frontend designs generated with its skill over designs generated without skills 67% of the time.
+- Users preferred its designs over those generated with popular third-party frontend design skills 75% of the time.
+
+These figures represent reported preference rates, not percentage improvements in design quality or overall engineering capability.
+
+Our experiments use different tasks and evaluation procedures and should not be treated as a direct replication of Google's internal evaluations.
+
+Nevertheless, the results highlight the importance of independently testing agent enhancements against specific development requirements.
+
+## Key Takeaways
+
+- More instructions do not necessarily produce better software.
+- Specialised design skills do not guarantee superior visual outcomes.
+- Additional functionality can introduce additional correctness risks.
+- Functional correctness, visual quality, and engineering reliability should be evaluated separately.
+- Autonomous execution cannot be reliably measured from final artefacts alone.
+
+Agent enhancements should be evaluated as empirical interventions rather than assumed improvements.
+
+## Repository Structure
+
+```text
+agentic-coding-benchmark/
+├── configs/
+├── evaluation/
+├── tasks/
+└── results/
+    ├── 001-agent-benchmark-studio/
+    ├── 002-portfolio/
+    ├── 003-watch-brand/
+    ├── submissions.json
+    └── source-manifest.json
+```
+
+- [`configs/`](configs/) — Proposed enhanced agent configurations.
+- [`evaluation/`](evaluation/) — Evaluation protocols and planned acceptance criteria. Refer to the individual round reports for the checks actually performed.
+- [`tasks/`](tasks/) — Original task prompts.
+- [`results/`](results/) — Submitted implementations, evaluation reports, and available evidence.
+- [`results/submissions.json`](results/submissions.json) — Submission identities, experimental mappings, and original archive hashes.
+- [`results/source-manifest.json`](results/source-manifest.json) — Source file provenance and integrity records.
+
+The original Chinese prompts and submitted application code have been preserved to support reproducibility. Individual round reports and much of the supporting material remain in Chinese.
+
+Dependency directories, generated build artefacts, and selected runtime files have been excluded. Some original font assets are not redistributed. See [`results/omitted-assets.json`](results/omitted-assets.json) for details. Each application's own README and package.json describe how to run it; the repository does not provide a universal one-command runner.
+
+## Limitations
+
+This is a small-scale exploratory benchmark, not a statistically validated study.
+
+- Each tested experimental condition was represented by a single implementation per task.
+- Complete generation transcripts, runtime measurements, and resource consumption data were unavailable.
+- Actual instruction and skill activation were not independently verified for every run.
+- Visual assessments contain subjective judgements.
+- Original browser evaluation evidence for Experiment 03 is currently unavailable; its report records earlier observations rather than claiming a fresh browser rerun. Online fonts also failed to load during that review.
+
+Consequently, these results cannot establish statistical significance, causal effects, or definitive model rankings.
+
+In particular, the benchmark does not establish whether custom instructions reduce premature task termination or the number of required human interventions.
+
+## Future Work
+
+Potential extensions include repeated trials, blind visual evaluations, standardised acceptance tests, controlled execution environments, and explicit measurements of:
+
+- First-pass completion rate
+- Human intervention frequency
+- Autonomous verification coverage
+- Execution time and resource consumption
+- Regression and edge-case reliability
+
+## Disclaimer
+
+This is an independent personal research project and is not affiliated with OpenAI, Google, or any other AI provider.
+
+The submitted applications are experimental artefacts, not production-ready financial tools or commercial services. All evaluation data are illustrative or used for testing. Known defects are preserved as experimental results.
+
+Public availability of this repository does not imply unrestricted licensing or redistribution rights for every included asset or dependency. No additional repository-wide licence is granted.
+
+---
+
+**Evaluate the deliverable, not just the model.**
