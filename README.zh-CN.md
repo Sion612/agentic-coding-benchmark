@@ -6,6 +6,10 @@
 
 面向真实工程交付的个人探索性横评：三项任务、十份成品。对比的是具体交付，不是厂商官方跑分或统计显著性研究。
 
+## 实验配置补充
+
+实验操作者确认，前两轮 Codex 增强组实际均使用同一份完整全局 `AGENTS.md`。原先仓库归档的是拟定精简版，现已按提供的中英对照稿还原完整混合语言版本，并保留历史拟定版和译本。详见[配置归档](configs/codex-enhanced/README.md)。实际指令包含在条件允许时调用 Gemini Decision MCP 进行任务分类的策略；调用是否发生、基准组工具是否一致均未知，不能将结果视为严格的单一提示词变量对照。
+
 ## 当前结果
 
 | 任务 | 提示词 | Codex AGENTS.md | Antigravity DemoLab |
@@ -21,7 +25,7 @@ Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报�
 ## 查阅与复现
 
 - `tasks/`：统一任务文本。
-- `configs/`：此前拟定的增强规则与 Skill 配置说明；不意味着每次生成时均已独立核实生效。
+- `configs/`：增强规则与 Skill 配置说明，含操作者确认实际使用的完整 Codex 配置（依据对照稿还原）及历史拟定版；不意味着每次生成时均已独立核实生效。
 - `evaluation/`：原计划协议、验收标准；实际完成的检查以各轮结果为准。
 - [`results/submissions.json`](results/submissions.json)：所有十份成品的文件、正确组别、证据 ID 与原 ZIP SHA-256；第二轮以用户最终更正为准。
 - `results/*/submissions/`：保留原始项目源码、依赖锁文件和适用的产品素材；未修改产品代码。为便于归档排除了依赖、构建产物和部分运行时文件。个别原包内的字体二进制未再分发，需从原始 ZIP 恢复（见 `results/omitted-assets.json`）。运行方法以项目自身 README、package.json 为准；并非统一的一键运行器。

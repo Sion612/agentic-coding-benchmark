@@ -19,11 +19,13 @@ Rather than relying solely on model benchmarks or vendor-reported performance, t
 | Configuration | Model / effort | Enhancement |
 |---|---|---|
 | Codex Baseline | GPT-6.2 Astra Max | No additional custom AGENTS.md |
-| Codex Enhanced | GPT-6.2 Astra Max | Custom AGENTS.md |
+| Codex Enhanced | GPT-6.2 Astra Max | Full custom AGENTS.md (including an advisory Gemini Decision MCP policy) |
 | Antigravity Baseline | Neon XHigh | No DemoLab |
 | Antigravity Enhanced | Neon XHigh | Gemini Frontend Design Skill |
 
 These are the intended experimental configurations. The exact runtime configuration, skill activation, and model routing were not independently verified for every implementation.
+
+The experiment operator subsequently confirmed that both Codex enhanced runs used the same full global AGENTS.md. The [configuration archive](configs/codex-enhanced/README.md) contains an original-language reconstruction from the supplied bilingual transcription, its Chinese reference version, and the earlier proposed instructions for traceability. The full configuration also calls for advisory Gemini Decision MCP task triage when available and permitted. Actual tool invocation and baseline tool availability are unknown; this is a potential confounding variable, so the comparison does not isolate the effect of instruction text alone.
 
 ## Benchmark Results
 
@@ -134,7 +136,7 @@ agentic-coding-benchmark/
     └── source-manifest.json
 ```
 
-- [`configs/`](configs/) — Proposed enhanced agent configurations.
+- [`configs/`](configs/) — Enhanced agent configurations, including the [operator-confirmed full Codex instructions](configs/codex-enhanced/README.md), reconstructed from the supplied bilingual text.
 - [`evaluation/`](evaluation/) — Evaluation protocols and planned acceptance criteria. Refer to the individual round reports for the checks actually performed.
 - [`tasks/`](tasks/) — Original task prompts.
 - [`results/`](results/) — Submitted implementations, evaluation reports, and available evidence.
@@ -151,7 +153,7 @@ This is a small-scale exploratory benchmark, not a statistically validated study
 
 - Each tested experimental condition was represented by a single implementation per task.
 - Complete generation transcripts, runtime measurements, and resource consumption data were unavailable.
-- Actual instruction and skill activation were not independently verified for every run.
+- Actual instruction and skill activation were not independently verified for every run. The confirmed Codex enhanced configuration also included a conditional Gemini Decision MCP policy; its invocation was not recorded, so instruction and tool effects cannot be isolated.
 - Visual assessments contain subjective judgements.
 - Original browser evaluation evidence for Experiment 03 is currently unavailable; its report records earlier observations rather than claiming a fresh browser rerun. Online fonts also failed to load during that review.
 

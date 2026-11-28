@@ -29,7 +29,13 @@
     "human_interventions": null,
     "elapsed_seconds": null,
     "quota_consumption": null,
-    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced"
+    "path": "results/001-agent-benchmark-studio/submissions/codex-enhanced",
+    "configuration_record": "configs/codex-enhanced/AGENTS.md",
+    "configuration_provenance": "operator confirmed same full global AGENTS.md used in both Codex enhanced runs; reconstructed from bilingual transcription, not byte-verified",
+    "gemini_decision_policy": "conditional default triage for new software engineering tasks",
+    "gemini_decision_invocation_verified": false,
+    "gemini_decision_invocations": null,
+    "gemini_decision_baseline_availability_verified": false
   },
   {
     "task": "001-agent-benchmark-studio",
@@ -93,7 +99,13 @@
     "human_interventions": null,
     "elapsed_seconds": null,
     "quota_consumption": null,
-    "path": "results/002-portfolio/submissions/codex-enhanced"
+    "path": "results/002-portfolio/submissions/codex-enhanced",
+    "configuration_record": "configs/codex-enhanced/AGENTS.md",
+    "configuration_provenance": "operator confirmed same full global AGENTS.md used in both Codex enhanced runs; reconstructed from bilingual transcription, not byte-verified",
+    "gemini_decision_policy": "conditional default triage for new software engineering tasks",
+    "gemini_decision_invocation_verified": false,
+    "gemini_decision_invocations": null,
+    "gemini_decision_baseline_availability_verified": false
   },
   {
     "task": "002-portfolio",
