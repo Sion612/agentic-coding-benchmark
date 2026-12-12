@@ -1,0 +1,20 @@
+{
+  "run_id": "demo-a1",
+  "task_id": "synthetic-fix",
+  "phase": "follow_up",
+  "agent_claimed_complete": true,
+  "continuation_prompts": 1,
+  "approval_replies": 1,
+  "clarification_replies": 0,
+  "process_notes": "Synthetic fixture only. No benchmark run took place. Operator observed a completion claim after one continuation and one approval, no clarifications.",
+  "manual_decisions": {
+    "FIX": {
+      "outcome": "pass",
+      "reason": "Independent checks FIX and REGRESSION passed. Expected and received 3."
+    },
+    "REGRESSION": {
+      "outcome": "pass",
+      "reason": "Independent checks FIX and REGRESSION passed. Expected and received 3."
+    }
+  }
+}

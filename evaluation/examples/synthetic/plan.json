@@ -1,0 +1,16 @@
+{
+  "study_id": "synthetic-demo",
+  "synthetic": true,
+  "tasks": {
+    "synthetic-fix": {
+      "cases": ["FIX", "REGRESSION"],
+      "prompt_file": "prompt.txt",
+      "prompt_sha256": "e50295b00913c96157bd2e352e3083ca1933aa0ca5830a4f34d1e717915ea531"
+    }
+  },
+  "runs": [
+    {"run_id": "demo-a1", "task_id": "synthetic-fix", "condition_id": "a", "replicate": 1},
+    {"run_id": "demo-b1", "task_id": "synthetic-fix", "condition_id": "b", "replicate": 1},
+    {"run_id": "demo-a2", "task_id": "synthetic-fix", "condition_id": "a", "replicate": 2}
+  ]
+}

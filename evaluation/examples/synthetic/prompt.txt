@@ -1,0 +1,1 @@
+Synthetic exercise: fix the example and preserve existing behavior.

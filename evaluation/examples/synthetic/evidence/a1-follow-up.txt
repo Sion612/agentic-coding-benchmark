@@ -1,0 +1,3 @@
+Synthetic fixture only. No benchmark run took place.
+Operator observed a completion claim after one continuation and one approval, no clarifications.
+Independent checks FIX and REGRESSION passed. Expected and received 3.

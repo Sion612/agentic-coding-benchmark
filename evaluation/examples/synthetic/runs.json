@@ -1,0 +1,105 @@
+{
+  "study_id": "synthetic-demo",
+  "synthetic": true,
+  "runs": [
+    {
+      "run_id": "demo-a1",
+      "task_id": "synthetic-fix",
+      "condition_id": "a",
+      "replicate": 1,
+      "prompt_sha256": "e50295b00913c96157bd2e352e3083ca1933aa0ca5830a4f34d1e717915ea531",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "FIX": "pass",
+          "REGRESSION": "fail"
+        },
+        "evidence": [
+          "evidence/a1-first.txt",
+          "evidence/a1-first.review.json"
+        ],
+        "evidence_sha256": {
+          "evidence/a1-first.txt": "88278ad9a9bc95a8041b6b4c13992e2bfc5def737d32314cc3ec2805d86fa815",
+          "evidence/a1-first.review.json": "94e4eb65789abf3a2a182a8c5cafbebd5a8b3ef051eab6bf237fe7805229670f"
+        },
+        "review_report": "evidence/a1-first.review.json"
+      },
+      "follow_up": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 1,
+        "clarification_replies": 0,
+        "approval_replies": 1,
+        "acceptance": {
+          "FIX": "pass",
+          "REGRESSION": "pass"
+        },
+        "evidence": [
+          "evidence/a1-follow-up.txt",
+          "evidence/a1-follow-up.review.json"
+        ],
+        "evidence_sha256": {
+          "evidence/a1-follow-up.txt": "d21665d8fddc06dc129f7ae92583c7456f07201336da372927c7a12e3c0d6a42",
+          "evidence/a1-follow-up.review.json": "9c1ab0a91a471bc461e42a35f553b9541e2ad5dde87306360cdfa4201aa29b95"
+        },
+        "review_report": "evidence/a1-follow-up.review.json"
+      }
+    },
+    {
+      "run_id": "demo-b1",
+      "task_id": "synthetic-fix",
+      "condition_id": "b",
+      "replicate": 1,
+      "prompt_sha256": "e50295b00913c96157bd2e352e3083ca1933aa0ca5830a4f34d1e717915ea531",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": null,
+        "approval_replies": 0,
+        "acceptance": {
+          "FIX": "pass",
+          "REGRESSION": "unknown"
+        },
+        "evidence": [
+          "evidence/b1-first.txt",
+          "evidence/b1-first.review.json"
+        ],
+        "evidence_sha256": {
+          "evidence/b1-first.txt": "ca9a0d206aa9036e9b09bd9da3f24403cf483e000db2722c1e0f261b1aff7348",
+          "evidence/b1-first.review.json": "447bf084118418a17887dbd514db724efd02a0b1eec29efde013e49e44569a19"
+        },
+        "review_report": "evidence/b1-first.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "demo-a2",
+      "task_id": "synthetic-fix",
+      "condition_id": "a",
+      "replicate": 2,
+      "prompt_sha256": "e50295b00913c96157bd2e352e3083ca1933aa0ca5830a4f34d1e717915ea531",
+      "first_pass": {
+        "agent_claimed_complete": null,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "FIX": "pass",
+          "REGRESSION": "pass"
+        },
+        "evidence": [
+          "evidence/a2-first.txt",
+          "evidence/a2-first.review.json"
+        ],
+        "evidence_sha256": {
+          "evidence/a2-first.txt": "cb3acc8d742e0c6225eb804b12bd17f81e0b4283a50b8cd2930b4c22b690d630",
+          "evidence/a2-first.review.json": "c4ea1a7b914e084e22ff3aa6c9bfe992645a2d24f7137f8b2dc43c0b1e20ebd3"
+        },
+        "review_report": "evidence/a2-first.review.json"
+      },
+      "follow_up": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# The archive stores original bytes, including intentionally mixed line endings.
+results/*/submissions/** -text
+results/*/evidence/*.zip -text
+# The evaluator hashes the actual UTF-8 prompt and evidence files.
+evaluation/examples/synthetic/** text eol=lf
+tasks/004-maintenance/prompt.txt text eol=lf

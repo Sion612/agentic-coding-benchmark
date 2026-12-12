@@ -1,0 +1,3 @@
+Synthetic fixture only. No benchmark run took place.
+Operator observed a completion claim, no continuation or approval. Clarifications were not recorded.
+Independent check FIX passed. REGRESSION could not run because its fixture was unavailable.

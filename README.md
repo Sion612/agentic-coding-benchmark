@@ -121,13 +121,46 @@ Nevertheless, the results highlight the importance of independently testing agen
 
 Agent enhancements should be evaluated as empirical interventions rather than assumed improvements.
 
+## Verify the historical archive
+
+From the repository root, use Python 3.11 or newer with the standard library only.
+
+```sh
+python -B scripts/verify_archive.py
+```
+
+This checks all 348 retained files across ten submissions, validates the two evidence ZIPs and recounts the archived F01–F15 outcomes for Experiment 01. F16 is reported separately. The command works offline and leaves submitted code untouched. It does not rerun applications, establish first-pass completion or recover the missing browser evidence for Experiment 03.
+
+See [archive verification](evaluation/archive-verification.md) for the expected output, corrected Experiment 02 mapping and Windows checkout guidance.
+
+## Measure a new maintenance task
+
+[Task 004](tasks/004-maintenance/README.md) uses a real deadline recognition bug in
+a pinned RubricTrail checkout. The plan reserves three fresh attempts per condition,
+with **zero agent runs recorded**. An independent checker covers eight behaviours.
+Three review decisions require separate evidence. First attempts, follow-ups,
+completion claims and human interventions stay separate.
+
+Try the [prospective evaluator](evaluation/prospective-runs.md) on synthetic data
+or run the repository checks locally with Python 3.11 or newer.
+
+```sh
+python -B scripts/evaluate_runs.py evaluation/examples/synthetic/plan.json evaluation/examples/synthetic/runs.json
+python -B -m unittest discover -s tests -v
+```
+
+The synthetic example demonstrates scoring and missing evidence. It contributes
+no observations to the historical results or the new task.
+
 ## Repository Structure
 
 ```text
 agentic-coding-benchmark/
 ├── configs/
 ├── evaluation/
+├── scripts/
 ├── tasks/
+├── tests/
 └── results/
     ├── 001-agent-benchmark-studio/
     ├── 002-portfolio/
@@ -138,7 +171,8 @@ agentic-coding-benchmark/
 
 - [`configs/`](configs/) — Enhanced agent configurations, including the [operator-confirmed full Codex instructions](configs/codex-enhanced/README.md), reconstructed from the supplied bilingual text.
 - [`evaluation/`](evaluation/) — Evaluation protocols and planned acceptance criteria. Refer to the individual round reports for the checks actually performed.
-- [`tasks/`](tasks/) — Original task prompts.
+- [`scripts/`](scripts/) and [`tests/`](tests/) — Offline verification tools and their regression tests.
+- [`tasks/`](tasks/) — Original prompts and the [maintenance exercise](tasks/004-maintenance/) with its plan and independent checks.
 - [`results/`](results/) — Submitted implementations, evaluation reports, and available evidence.
 - [`results/submissions.json`](results/submissions.json) — Submission identities, experimental mappings, and original archive hashes.
 - [`results/source-manifest.json`](results/source-manifest.json) — Source file provenance and integrity records.

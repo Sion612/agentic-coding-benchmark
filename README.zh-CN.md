@@ -22,9 +22,30 @@
 
 Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报告使用前端 Skill 的设计偏好胜率为 67%（对无 Skill）和 75%（对流行第三方 Skill）。这些是偏好比例，不是质量提升幅度，不是整体工程能力；本项目的任务与评测方法不等价于团队内部评测。
 
+## 评测一次真实的维护任务
+
+[任务 004](tasks/004-maintenance/README.zh-CN.md) 以 RubricTrail 中把开放提交日误当成截止日的问题为起点。计划为每组预留三次独立尝试，**目前没有记录真实运行**。独立脚本检查八种行为，另外三项需要人工复核。汇总器区分第一次交付和追加提示后的结果，单列完成声明与人工干预。
+
+使用 Python 3.11 或更高版本，可以先在本地运行[合成示例与回归测试](evaluation/prospective-runs.md)。
+
+```sh
+python -B scripts/evaluate_runs.py evaluation/examples/synthetic/plan.json evaluation/examples/synthetic/runs.json
+python -B -m unittest discover -s tests -v
+```
+
+示例只演示计分和证据不足时的处理，不计入历史结果或新任务。
+
 ## 查阅与复现
 
-- `tasks/`：统一任务文本。
+在仓库根目录运行以下命令。只需 Python 3.11 或更高版本的标准库。
+
+```sh
+python -B scripts/verify_archive.py
+```
+
+命令会离线核对三轮十份提交的 348 个收录文件和两份证据 ZIP，从第一轮逐项记录复算 F01–F15，单列 F16。它不会启动应用或复跑浏览器测试，也无法确认首次交付状态或补回第三轮缺失的浏览器证据。预期输出、第二轮更正后的映射和 Windows 换行处理见[档案校验说明](evaluation/archive-verification.md)。
+
+- [`tasks/`](tasks/) 收录原始任务文本和[维护练习](tasks/004-maintenance/README.zh-CN.md)的运行计划与独立验收用例。
 - `configs/`：增强规则与 Skill 配置说明，含操作者确认实际使用的完整 Codex 配置（依据对照稿还原）及历史拟定版；不意味着每次生成时均已独立核实生效。
 - `evaluation/`：原计划协议、验收标准；实际完成的检查以各轮结果为准。
 - [`results/submissions.json`](results/submissions.json)：所有十份成品的文件、正确组别、证据 ID 与原 ZIP SHA-256；第二轮以用户最终更正为准。

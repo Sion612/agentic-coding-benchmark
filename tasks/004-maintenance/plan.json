@@ -1,0 +1,22 @@
+{
+  "study_id": "maintenance-004-pilot",
+  "synthetic": false,
+  "tasks": {
+    "004-maintenance": {
+      "repository": "https://github.com/Sion612/rubrictrail",
+      "base_commit": "ef672f51d9eaef8e764c5bba351a12bf45944986",
+      "prompt_file": "prompt.txt",
+      "machine_cases": ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08"],
+      "prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+      "cases": ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "R01", "R02", "R03"]
+    }
+  },
+  "runs": [
+    {"run_id": "004-b1", "task_id": "004-maintenance", "condition_id": "codex-baseline", "replicate": 1},
+    {"run_id": "004-e1", "task_id": "004-maintenance", "condition_id": "codex-enhanced", "replicate": 1},
+    {"run_id": "004-e2", "task_id": "004-maintenance", "condition_id": "codex-enhanced", "replicate": 2},
+    {"run_id": "004-b2", "task_id": "004-maintenance", "condition_id": "codex-baseline", "replicate": 2},
+    {"run_id": "004-b3", "task_id": "004-maintenance", "condition_id": "codex-baseline", "replicate": 3},
+    {"run_id": "004-e3", "task_id": "004-maintenance", "condition_id": "codex-enhanced", "replicate": 3}
+  ]
+}
