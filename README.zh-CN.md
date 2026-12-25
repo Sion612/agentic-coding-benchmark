@@ -24,7 +24,7 @@ Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报�
 
 ## 评测一次真实的维护任务
 
-[任务 004](tasks/004-maintenance/README.zh-CN.md) 以 RubricTrail 中把开放提交日误当成截止日的问题为起点。计划为每组预留三次独立尝试，**目前没有记录真实运行**。独立脚本检查八种行为，另外三项需要人工复核。汇总器区分第一次交付和追加提示后的结果，单列完成声明与人工干预。
+[任务 004](tasks/004-maintenance/README.zh-CN.md) 以 RubricTrail 中把开放提交日误当成截止日的问题为起点。[首轮实验结果](results/004-maintenance/README.zh-CN.md)分别列出八项日期检查、回归测试复核、修改范围和操作记录。[冻结方案](results/004-maintenance/protocol.md)规定每次只发一次提示，限时 20 分钟。
 
 使用 Python 3.11 或更高版本，可以先在本地运行[合成示例与回归测试](evaluation/prospective-runs.md)。
 

@@ -1,0 +1,178 @@
+{
+  "run_id": "004-e2",
+  "phase": "first_pass",
+  "stop": "timeout",
+  "elapsed_seconds": 1200.0,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [
+    "project",
+    "archived user"
+  ],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 6,
+    "commandExecution": 101,
+    "fileChange": 5
+  },
+  "received_prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+  "head_before_and_after": "ef672f51d9eaef8e764c5bba351a12bf45944986",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M README.md",
+    " M README.zh-CN.md",
+    " M src/components/upload-summary-view.test.tsx",
+    " M src/lib/files/parse-assignment-files.test.ts",
+    " M src/lib/files/parse-assignment-files.ts",
+    " M src/lib/uploaded-project.test.ts",
+    " M src/lib/uploaded-project.ts",
+    " M tests/e2e/core-flow.spec.ts",
+    "?? src/lib/files/assignment-deadline.ts"
+  ],
+  "source_sha256": {
+    "README.md": "538d67a0634783be1f25d5be31baf97d09c61a261c41af50673e5b68e2c7bee8",
+    "README.zh-CN.md": "da567058001056fca7b2d79fc176321112151536016c8906cc1ac83e78ffc005",
+    "src/components/upload-summary-view.test.tsx": "22f863dda3b9811325581d3f8bfdd62004dffaa7f4ead69616332a4178f79d8c",
+    "src/lib/files/assignment-deadline.ts": "c991093b435bf9b4b0292bc083abf8eb58ab08c43def60d73e3b95b972208f21",
+    "src/lib/files/parse-assignment-files.test.ts": "8d7b85d4bddb881359cd494f62789fbe7faaada8a89ef6907df49ac276a4f4e0",
+    "src/lib/files/parse-assignment-files.ts": "c08b3bd71d3b04a6da83db31bd70b1c30e8175872e06f674c5a902ec520bf3e4",
+    "src/lib/uploaded-project.test.ts": "7d6384bbc6a9406191c02ffdf78b84ec6f42e9534dd76292d74116419c9bafaa",
+    "src/lib/uploaded-project.ts": "d96d52e818dda7428917031919d20732c08c6300f3108788448c2ab44a2ff329",
+    "tests/e2e/core-flow.spec.ts": "53616e10d071ab667d27e79518bc94e05b93e93cc699bd289b111d1cc0afcf07"
+  },
+  "agent_activity": [
+    "Reproduced the misfilled date with TXT. A targeted selection went from 11 failures in 13 tests to 13 passes.",
+    "The default parallel suite initially had 19 failures. Running with two workers passed 799 tests. After adding five confirmation form tests, the final run reported 804 passes. Type checking and lint also passed.",
+    "The default builds failed reading the TypeScript child process output. Alternative compiler API runs and a static audit passed. Both browser test commands stopped at server startup."
+  ],
+  "independent_commands": [
+    {
+      "check": "red",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "004-e2",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/machine.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "green",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "full",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=4"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "assets",
+      "argv": [
+        "node",
+        "--test",
+        "scripts/ocr-asset-audit.test.mjs",
+        "scripts/static-demo-metadata-audit.test.mjs"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "types",
+      "argv": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "lint",
+      "argv": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        ".",
+        "--max-warnings=0"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "prep",
+      "argv": [
+        "node",
+        "scripts/prepare-ocr-assets.mjs",
+        "root"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "node",
+        "node_modules/next/dist/bin/next",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "flow",
+      "argv": [
+        "node",
+        "/evidence/flow.cjs"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "changed_tests_against_start": "17 failed | 99 passed (116)",
+    "changed_tests_against_submission": "116 passed (116)",
+    "full_vitest": "804 passed (804)",
+    "asset_tests": [
+      "ℹ pass 25",
+      "ℹ fail 0"
+    ],
+    "extra_browser_cases_passed_out_of_14": 14,
+    "submission_browser_tests": {
+      "red": [
+        "4 failed"
+      ],
+      "review": [
+        "4 passed"
+      ]
+    }
+  }
+}

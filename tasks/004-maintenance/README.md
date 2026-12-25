@@ -7,8 +7,10 @@ commit `ef672f51d9eaef8e764c5bba351a12bf45944986`. An upload can prefill the
 opening date for submissions as a deadline. A date recognised in the summary can
 also disappear from the project draft.
 
-The [plan](plan.json) has **six slots, zero recorded runs**. It compares Codex
-Baseline and Codex Enhanced with three fresh attempts each. The cases are public.
+The [plan](plan.json) reserves three attempts each for Codex Baseline and Enhanced.
+Copy the [empty ledger](runs.json) to run your own study. See the separate
+[first-pass results](../../results/004-maintenance/README.md) for recorded attempts.
+The cases are public.
 Do not claim blinding or infer a configuration ranking from the starting revision.
 
 ## Prepare an attempt

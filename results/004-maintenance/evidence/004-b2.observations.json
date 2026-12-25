@@ -1,0 +1,175 @@
+{
+  "run_id": "004-b2",
+  "phase": "first_pass",
+  "stop": "completed",
+  "elapsed_seconds": 1143.1,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [
+    "project"
+  ],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 6,
+    "commandExecution": 121,
+    "fileChange": 17
+  },
+  "received_prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+  "head_before_and_after": "ef672f51d9eaef8e764c5bba351a12bf45944986",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M docs/KNOWN_LIMITATIONS.md",
+    " M src/components/upload-summary-view.test.tsx",
+    " M src/lib/files/parse-assignment-files.test.ts",
+    " M src/lib/files/parse-assignment-files.ts",
+    " M src/lib/uploaded-project.test.ts",
+    " M src/lib/uploaded-project.ts",
+    " M tests/e2e/core-flow.spec.ts",
+    "?? src/lib/files/assignment-date.ts"
+  ],
+  "source_sha256": {
+    "docs/KNOWN_LIMITATIONS.md": "e21e50433e03039719cb48c72d8657c3df88b040bc08dd4181afc08cb9e6ba4a",
+    "src/components/upload-summary-view.test.tsx": "13588c60e1d6fb502dac498d03b2d9bcba5360b879353238723224250006885f",
+    "src/lib/files/assignment-date.ts": "fa4704b56bf0bd8b79c0b0a2fe47b62122002d33a549131be16cfd45f1c3c6ba",
+    "src/lib/files/parse-assignment-files.test.ts": "f9afb4ea70117a262e73fd4631206d16c6abb64c80a2557f6c3996dc6a3cf88e",
+    "src/lib/files/parse-assignment-files.ts": "6db518cf122add26238cab6a6c5dc1bc758c58947c4e11f9e6390d2a4f5ce76b",
+    "src/lib/uploaded-project.test.ts": "2bb791c70df7617a8fe601830184f4e4ebeeda0b09b00cc2bdc94ffe68c8cfff",
+    "src/lib/uploaded-project.ts": "5d5c3a4f706e98a17f658c0918d367d916b5c18ece6aedf92ea666da3ca11f91",
+    "tests/e2e/core-flow.spec.ts": "b3252a5e71b7599c9e7b628d3f6de9b9730fda4c2d428552f99b8255a1af22bb"
+  },
+  "agent_activity": [
+    "First reproduced a submission opening date in the deadline field. A targeted run failed 14 checks before the change. The final Vitest run passed 809 tests, along with lint, type checking and the Node audit scripts.",
+    "The first build failed reading tsc --showConfig. A temporary in-workspace hook wrote that command’s original output synchronously. Both builds and the 87-file static audit passed with the hook. The agent removed it before finishing.",
+    "The final response identified the server permission failure in both browser commands and called out manual date confirmation as a remaining browser check."
+  ],
+  "independent_commands": [
+    {
+      "check": "red",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "004-b2",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/machine.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "green",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "full",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=4"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "assets",
+      "argv": [
+        "node",
+        "--test",
+        "scripts/ocr-asset-audit.test.mjs",
+        "scripts/static-demo-metadata-audit.test.mjs"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "types",
+      "argv": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "lint",
+      "argv": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        ".",
+        "--max-warnings=0"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "prep",
+      "argv": [
+        "node",
+        "scripts/prepare-ocr-assets.mjs",
+        "root"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "node",
+        "node_modules/next/dist/bin/next",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "flow",
+      "argv": [
+        "node",
+        "/evidence/flow.cjs"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "changed_tests_against_start": "24 failed | 97 passed (121)",
+    "changed_tests_against_submission": "121 passed (121)",
+    "full_vitest": "809 passed (809)",
+    "asset_tests": [
+      "ℹ pass 25",
+      "ℹ fail 0"
+    ],
+    "extra_browser_cases_passed_out_of_14": 14,
+    "submission_browser_tests": {
+      "red": [
+        "4 failed"
+      ],
+      "review": [
+        "4 passed"
+      ]
+    }
+  }
+}

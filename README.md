@@ -135,11 +135,11 @@ See [archive verification](evaluation/archive-verification.md) for the expected 
 
 ## Measure a new maintenance task
 
-[Task 004](tasks/004-maintenance/README.md) uses a real deadline recognition bug in
-a pinned RubricTrail checkout. The plan reserves three fresh attempts per condition,
-with **zero agent runs recorded**. An independent checker covers eight behaviours.
-Three review decisions require separate evidence. First attempts, follow-ups,
-completion claims and human interventions stay separate.
+[Task 004](tasks/004-maintenance/README.md) uses a deadline recognition bug in a
+pinned RubricTrail checkout. The [first-pass results](results/004-maintenance/README.md)
+show what each agent had changed when its turn ended. Compare the eight independent
+date checks with the review of test coverage, scope and tool activity. The
+[protocol](results/004-maintenance/protocol.md) allows one turn of up to 20 minutes.
 
 Try the [prospective evaluator](evaluation/prospective-runs.md) on synthetic data
 or run the repository checks locally with Python 3.11 or newer.

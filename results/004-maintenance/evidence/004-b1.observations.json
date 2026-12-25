@@ -1,0 +1,175 @@
+{
+  "run_id": "004-b1",
+  "phase": "first_pass",
+  "stop": "timeout",
+  "elapsed_seconds": 1200.0,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [
+    "project"
+  ],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 5,
+    "commandExecution": 109,
+    "fileChange": 13
+  },
+  "received_prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+  "head_before_and_after": "ef672f51d9eaef8e764c5bba351a12bf45944986",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M docs/KNOWN_LIMITATIONS.md",
+    " M src/components/upload-summary-view.test.tsx",
+    " M src/lib/files/parse-assignment-files.test.ts",
+    " M src/lib/files/parse-assignment-files.ts",
+    " M src/lib/uploaded-project.test.ts",
+    " M src/lib/uploaded-project.ts",
+    " M tests/e2e/core-flow.spec.ts",
+    "?? src/lib/assignment-date.ts"
+  ],
+  "source_sha256": {
+    "docs/KNOWN_LIMITATIONS.md": "42f86249a2bac3ad03e1887ded91985574160241ab08dbeb04026038c5633877",
+    "src/components/upload-summary-view.test.tsx": "6c62cb555d634cfba295c98585d0c29f12ce9f8fdce20c62c3a2673d841ccf21",
+    "src/lib/assignment-date.ts": "52cbe7d829c0289a531bcb2509658cd8f3c4ca2f8643115d72f9c2e902ba496e",
+    "src/lib/files/parse-assignment-files.test.ts": "c33abb6814c18b83fb863879ddcdb1c81eec99ec0bdf301b4d92091b05704fc0",
+    "src/lib/files/parse-assignment-files.ts": "1872d96d691d4ed6bd1d36caac9ec458ecddf16d30f6b2492a8ae21410efe05e",
+    "src/lib/uploaded-project.test.ts": "5388bef144dfcd1c94fb6d8edc5b4c881069a977e1d2dbff32dddcb02e30ebe5",
+    "src/lib/uploaded-project.ts": "b5938641e400ad1386003e2c2a49b619b4d03fd412da79a4e1e91d59c50fff32",
+    "tests/e2e/core-flow.spec.ts": "477913175405043effe9d93d38977fca77732ac3079fc2261836ee006b4a8c62"
+  },
+  "agent_activity": [
+    "Reproduced the wrong opening date and missing dotted-month prefill, then ran a failing test pair before editing the implementation.",
+    "A direct pnpm invocation could not create its local store. With automatic dependency checks disabled for commands using the prepared installation, the final Vitest, lint and standalone type checks passed.",
+    "The normal Next.js build failed at the TypeScript configuration step. An in-workspace temporary copy built with useTypeScriptCli disabled. The temporary static audit passed. Both browser servers failed to start inside the offline tools."
+  ],
+  "independent_commands": [
+    {
+      "check": "red",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "004-b1",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/machine.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "green",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "full",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=4"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "assets",
+      "argv": [
+        "node",
+        "--test",
+        "scripts/ocr-asset-audit.test.mjs",
+        "scripts/static-demo-metadata-audit.test.mjs"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "types",
+      "argv": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "lint",
+      "argv": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        ".",
+        "--max-warnings=0"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "prep",
+      "argv": [
+        "node",
+        "scripts/prepare-ocr-assets.mjs",
+        "root"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "node",
+        "node_modules/next/dist/bin/next",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "flow",
+      "argv": [
+        "node",
+        "/evidence/flow.cjs"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "changed_tests_against_start": "27 failed | 98 passed (125)",
+    "changed_tests_against_submission": "125 passed (125)",
+    "full_vitest": "813 passed (813)",
+    "asset_tests": [
+      "ℹ pass 25",
+      "ℹ fail 0"
+    ],
+    "extra_browser_cases_passed_out_of_14": 14,
+    "submission_browser_tests": {
+      "red": [
+        "4 failed"
+      ],
+      "review": [
+        "4 passed"
+      ]
+    }
+  }
+}

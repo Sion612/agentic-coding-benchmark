@@ -4,3 +4,5 @@ results/*/evidence/*.zip -text
 # The evaluator hashes the actual UTF-8 prompt and evidence files.
 evaluation/examples/synthetic/** text eol=lf
 tasks/004-maintenance/prompt.txt text eol=lf
+# Task 004 hashes the bytes of the reports on every platform.
+results/004-maintenance/evidence/*.json text eol=lf

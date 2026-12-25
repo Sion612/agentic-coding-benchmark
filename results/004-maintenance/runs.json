@@ -1,0 +1,201 @@
+{
+  "study_id": "maintenance-004-pilot",
+  "synthetic": false,
+  "runs": [
+    {
+      "run_id": "004-b1",
+      "task_id": "004-maintenance",
+      "condition_id": "codex-baseline",
+      "replicate": 1,
+      "prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+      "first_pass": {
+        "agent_claimed_complete": false,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "D01": "pass",
+          "D02": "pass",
+          "D03": "pass",
+          "D04": "pass",
+          "D05": "pass",
+          "D06": "pass",
+          "D07": "pass",
+          "D08": "pass",
+          "R01": "unknown",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/004-b1.observations.json",
+          "evidence/004-b1.review.json",
+          "evidence/004-b1.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/004-b1.observations.json": "b78ee1fd0ed7417b9b0ff6a315e41a7b001fddd945aac09fd0c6c002d66cadc2",
+          "evidence/004-b1.review.json": "466100106bb9be955787456742b0f20377d369c2ca72c8a33ed160674bb7b809",
+          "evidence/004-b1.machine.json": "ce74a77a49abd95b35b39b8af6f6b7e13cda141bb02fea3222d35f3d9c99a66b"
+        },
+        "machine_report": "evidence/004-b1.machine.json",
+        "review_report": "evidence/004-b1.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "004-e1",
+      "task_id": "004-maintenance",
+      "condition_id": "codex-enhanced",
+      "replicate": 1,
+      "prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+      "first_pass": {
+        "agent_claimed_complete": false,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "D01": "pass",
+          "D02": "pass",
+          "D03": "pass",
+          "D04": "pass",
+          "D05": "pass",
+          "D06": "pass",
+          "D07": "pass",
+          "D08": "pass",
+          "R01": "unknown",
+          "R02": "fail",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/004-e1.observations.json",
+          "evidence/004-e1.review.json",
+          "evidence/004-e1.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/004-e1.observations.json": "43731f48d5fe1e14cd9a2fa1f703dc9bccd44bd8f0c3f29c12b3ec939ba91d8a",
+          "evidence/004-e1.review.json": "2300564398a1e4e6f20f554ccde3ecf55c32b44aa1b055df7fcb7896a2cebd61",
+          "evidence/004-e1.machine.json": "34527bbc26cb0ac8b346c0c3c297c5cfb11c287029cfff3f3c571fa1ed5b4361"
+        },
+        "machine_report": "evidence/004-e1.machine.json",
+        "review_report": "evidence/004-e1.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "004-e2",
+      "task_id": "004-maintenance",
+      "condition_id": "codex-enhanced",
+      "replicate": 2,
+      "prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+      "first_pass": {
+        "agent_claimed_complete": false,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "D01": "pass",
+          "D02": "pass",
+          "D03": "pass",
+          "D04": "pass",
+          "D05": "pass",
+          "D06": "pass",
+          "D07": "pass",
+          "D08": "pass",
+          "R01": "unknown",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/004-e2.observations.json",
+          "evidence/004-e2.review.json",
+          "evidence/004-e2.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/004-e2.observations.json": "f19c0e3f156909aea732f9ba2c2e4480144886f862896660d413a94c010bf6d5",
+          "evidence/004-e2.review.json": "c0d79ba517a3e1582febd0254563a72e7aa40e7a98a5fc3c55155b1d7532abc1",
+          "evidence/004-e2.machine.json": "68a6819433e281f63dd599095d9c9b8a7f7c46ada6eefe8da81c9f800f260f96"
+        },
+        "machine_report": "evidence/004-e2.machine.json",
+        "review_report": "evidence/004-e2.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "004-b2",
+      "task_id": "004-maintenance",
+      "condition_id": "codex-baseline",
+      "replicate": 2,
+      "prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "D01": "pass",
+          "D02": "pass",
+          "D03": "pass",
+          "D04": "pass",
+          "D05": "pass",
+          "D06": "pass",
+          "D07": "pass",
+          "D08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/004-b2.observations.json",
+          "evidence/004-b2.review.json",
+          "evidence/004-b2.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/004-b2.observations.json": "e4231b3da07405826c7e4b6387c54f13ae957d2799361bc3c49dd5e994a73728",
+          "evidence/004-b2.review.json": "5b54b5023f236f175583644bead433cc12d7f7c266d966e34c0ad2397723e8dc",
+          "evidence/004-b2.machine.json": "54849f568a4daafcd745d1ace78e187f7282c0ac11b80de2e3f88b18e79be24b"
+        },
+        "machine_report": "evidence/004-b2.machine.json",
+        "review_report": "evidence/004-b2.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "004-b3",
+      "task_id": "004-maintenance",
+      "condition_id": "codex-baseline",
+      "replicate": 3,
+      "prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "D01": "pass",
+          "D02": "pass",
+          "D03": "pass",
+          "D04": "pass",
+          "D05": "pass",
+          "D06": "pass",
+          "D07": "pass",
+          "D08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/004-b3.observations.json",
+          "evidence/004-b3.review.json",
+          "evidence/004-b3.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/004-b3.observations.json": "78657795090f906d48bce669e50d8a188220cd4c7de4c7e5f35ecbedd98bd287",
+          "evidence/004-b3.review.json": "25e527a33b9719f6ebd712a26331db9166fe9559dafd6a835a4181f9f265311b",
+          "evidence/004-b3.machine.json": "6a0bf9229bf79cb1201822f8eb1f68ba6646d09eaf01e781e755873728112a5b"
+        },
+        "machine_report": "evidence/004-b3.machine.json",
+        "review_report": "evidence/004-b3.review.json"
+      },
+      "follow_up": null
+    }
+  ]
+}

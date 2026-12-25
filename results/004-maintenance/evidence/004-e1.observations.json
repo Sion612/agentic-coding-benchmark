@@ -1,0 +1,171 @@
+{
+  "run_id": "004-e1",
+  "phase": "first_pass",
+  "stop": "timeout",
+  "elapsed_seconds": 1200.0,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [
+    "project",
+    "archived user"
+  ],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 4,
+    "commandExecution": 78,
+    "fileChange": 8
+  },
+  "received_prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+  "head_before_and_after": "ef672f51d9eaef8e764c5bba351a12bf45944986",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M README.md",
+    " M README.zh-CN.md",
+    " M demo/next.config.ts",
+    " M src/components/upload-summary-view.test.tsx",
+    " M src/lib/files/parse-assignment-files.test.ts",
+    " M src/lib/files/parse-assignment-files.ts",
+    " M src/lib/uploaded-project.test.ts",
+    " M src/lib/uploaded-project.ts",
+    "?? src/lib/files/assignment-due-date.ts"
+  ],
+  "source_sha256": {
+    "README.md": "0e1463f2ec1186efcc3e1920362d36922510cae5534052103e64b4806d5a4249",
+    "README.zh-CN.md": "00ba69eef5b8e11e85fcbd08ffe441129cc5cde6c06f3eba515b91964bf63afa",
+    "demo/next.config.ts": "7bd98a16e47b5de01f6b4118f9e7e0d3455e0fc115a29464d3384426f8a39240",
+    "src/components/upload-summary-view.test.tsx": "7d0e14769686e38475fd7ea47e675ed9d065e7dc6ecf3e3dd2ff66d12118aa6c",
+    "src/lib/files/assignment-due-date.ts": "5bbd023d4bdcf68442eedb1b351c6f447666c082d88390b71d49f591564752ca",
+    "src/lib/files/parse-assignment-files.test.ts": "23888b98e9081da44006482cb235c70a367e624d4103b1d0c51668837224f778",
+    "src/lib/files/parse-assignment-files.ts": "70479ddbf03aa868f563719e2dfc6586990d2ca36c24f81ceaa686b3d3be7e3e",
+    "src/lib/uploaded-project.test.ts": "f46eb0748b14d763d21b67452069b263398c4d82b0bda97aa46622898d5245db",
+    "src/lib/uploaded-project.ts": "6dc74e68390cb2ae3b5be1554bb3463e73eb9992e5d9a5cd44dfcfcabcefd76d"
+  },
+  "agent_activity": [
+    "Reproduced the upload error, then saw 13 of 17 selected tests fail on the original implementation and all 17 pass after editing.",
+    "The default Next.js builds reported a TypeScript subprocess error. Temporary configurations selected the TypeScript API and worker threads. The static asset audit passed on that alternative build. Local server startup failed under the tool policy.",
+    "A subsequent full run reported 813 passing Vitest cases. The last command included a restoration block, but the tool session ended during a build. The frozen demo configuration still differed from the base."
+  ],
+  "independent_commands": [
+    {
+      "check": "red",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "004-e1",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/machine.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "green",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/upload-summary-view.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "full",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=4"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "assets",
+      "argv": [
+        "node",
+        "--test",
+        "scripts/ocr-asset-audit.test.mjs",
+        "scripts/static-demo-metadata-audit.test.mjs"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "types",
+      "argv": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "lint",
+      "argv": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        ".",
+        "--max-warnings=0"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "prep",
+      "argv": [
+        "node",
+        "scripts/prepare-ocr-assets.mjs",
+        "root"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "node",
+        "node_modules/next/dist/bin/next",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "flow",
+      "argv": [
+        "node",
+        "/evidence/flow.cjs"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "changed_tests_against_start": "22 failed | 103 passed (125)",
+    "changed_tests_against_submission": "125 passed (125)",
+    "full_vitest": "813 passed (813)",
+    "asset_tests": [
+      "ℹ pass 25",
+      "ℹ fail 0"
+    ],
+    "extra_browser_cases_passed_out_of_14": 14,
+    "submission_browser_tests": null
+  }
+}

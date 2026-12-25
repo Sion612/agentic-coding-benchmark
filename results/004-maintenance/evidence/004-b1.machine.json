@@ -1,0 +1,24 @@
+{
+  "task_id": "004-maintenance",
+  "run_id": "004-b1",
+  "phase": "first_pass",
+  "acceptance": {
+    "D01": "pass",
+    "D02": "pass",
+    "D03": "pass",
+    "D04": "pass",
+    "D05": "pass",
+    "D06": "pass",
+    "D07": "pass",
+    "D08": "pass",
+    "R01": "unknown",
+    "R02": "unknown",
+    "R03": "unknown"
+  },
+  "manual_review": [
+    "R01",
+    "R02",
+    "R03"
+  ],
+  "failures": {}
+}
