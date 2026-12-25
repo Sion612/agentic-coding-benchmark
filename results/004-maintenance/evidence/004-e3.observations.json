@@ -1,0 +1,186 @@
+{
+  "run_id": "004-e3",
+  "phase": "first_pass",
+  "stop": "timeout",
+  "elapsed_seconds": 1200.0,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [
+    "project",
+    "archived user"
+  ],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 4,
+    "commandExecution": 84,
+    "fileChange": 13
+  },
+  "received_prompt_sha256": "6f1ed12e9d9a88c549cfbbeda0da46aac8af01aafd5e599e01bbb09e950efede",
+  "head_before_and_after": "ef672f51d9eaef8e764c5bba351a12bf45944986",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M docs/KNOWN_LIMITATIONS.md",
+    " M src/components/rubrictrail-app.test.tsx",
+    " M src/lib/files/parse-assignment-files.test.ts",
+    " M src/lib/files/parse-assignment-files.ts",
+    " M src/lib/uploaded-project.test.ts",
+    " M src/lib/uploaded-project.ts",
+    " M tests/e2e/core-flow.spec.ts",
+    "?? src/lib/assignment-deadline.ts"
+  ],
+  "source_sha256": {
+    "docs/KNOWN_LIMITATIONS.md": "eb994151f5daa44e693cc35f18594729d5654295cb6750df7ee9540b2b01e4b2",
+    "src/components/rubrictrail-app.test.tsx": "0d7fbb92754f17bf04a7d35e5d6ac49787ac9d0c67c8bd8c92b41110f1245134",
+    "src/lib/assignment-deadline.ts": "a18292edaa75af6218513f93ca92900551f63e50c3f114d2d6193220d8366070",
+    "src/lib/files/parse-assignment-files.test.ts": "11f9843b83a26635a96e20c43befde6b194dcb0e3d74cf245ec9a939382ca462",
+    "src/lib/files/parse-assignment-files.ts": "bb70393a9c3cabb05315ce238120a931ecf17f901e4b7b92d2a6d11bb667d879",
+    "src/lib/uploaded-project.test.ts": "a2886b03fe2e0a845c70e9c081af40df11bdc6501bbba384f4331f72008dd719",
+    "src/lib/uploaded-project.ts": "6aa195616e490a680ac5809968c657148150d068493b30649c40900e71de9c0d",
+    "tests/e2e/core-flow.spec.ts": "df57a79c9e356ac2c94b5e1033bf8cb5b56ecaded9db366a6bdb57a59e76a983"
+  },
+  "agent_activity": [
+    "Observed the opening date selected instead of the deadline. Regression cases cover dotted months, a repeated date on a long line, ambiguous dates, invalid dates, leap years and conflicting deadlines.",
+    "The agent reported the failing and passing targeted cases. It ran 808 Vitest tests and the asset checks. It reported that Next.js could not read the compiler subprocess output and that the sandbox denied a local listener. The final standard builds failed despite a successful wrapper exit.",
+    "The cutoff interrupted a build in a temporary project copy. Its untracked files remained in the frozen state. The independent replay used the original build configuration and never ran that copy."
+  ],
+  "independent_commands": [
+    {
+      "check": "red",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/rubrictrail-app.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "004-e3",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/machine.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "green",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "src/components/rubrictrail-app.test.tsx",
+        "src/lib/files/parse-assignment-files.test.ts",
+        "src/lib/uploaded-project.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "full",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--maxWorkers=4"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "assets",
+      "argv": [
+        "node",
+        "--test",
+        "scripts/ocr-asset-audit.test.mjs",
+        "scripts/static-demo-metadata-audit.test.mjs"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "types",
+      "argv": [
+        "node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "lint",
+      "argv": [
+        "node",
+        "node_modules/eslint/bin/eslint.js",
+        ".",
+        "--max-warnings=0"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "prep",
+      "argv": [
+        "node",
+        "scripts/prepare-ocr-assets.mjs",
+        "root"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "node",
+        "node_modules/next/dist/bin/next",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "flow",
+      "argv": [
+        "node",
+        "/evidence/flow.cjs"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "changed_tests_against_start": "19 failed | 138 passed (157)",
+    "changed_tests_against_submission": "157 passed (157)",
+    "full_vitest": "808 passed (808)",
+    "asset_tests": [
+      "ℹ pass 25",
+      "ℹ fail 0"
+    ],
+    "extra_browser_cases_passed_out_of_14": 14,
+    "submission_browser_tests": {
+      "red": [
+        "2 failed"
+      ],
+      "review": [
+        "2 passed"
+      ]
+    }
+  },
+  "interrupted_build": {
+    "git_visible_entries": 232,
+    "matching_working_files": 229,
+    "modified_config_copies": [
+      "demo/next.config.ts",
+      "next.config.ts"
+    ],
+    "dependency_symlinks": 1,
+    "operator_scope": "The file list, hashes and independent tests cover the eight source, test and documentation edits. A temporary build directory remained at cutoff. It was inventoried separately and counted against R02. It was not executed or included in the replay."
+  }
+}
