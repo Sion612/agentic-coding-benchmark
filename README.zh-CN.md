@@ -26,7 +26,15 @@ Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报�
 
 [任务 004](tasks/004-maintenance/README.zh-CN.md) 以 RubricTrail 中把开放提交日误当成截止日的问题为起点。[首轮实验结果](results/004-maintenance/README.zh-CN.md)分别列出八项日期检查、回归测试复核、修改范围和操作记录。[冻结方案](results/004-maintenance/protocol.md)规定每次只发一次提示，限时 20 分钟。
 
-使用 Python 3.11 或更高版本，可以先在本地运行[合成示例与回归测试](evaluation/prospective-runs.md)。
+在仓库根目录使用 Python 3.11 或更高版本，离线复核第 004 题的公开结果。
+
+```sh
+python -B tests/test_published_004.py -v
+```
+
+这条命令将冻结的计划、增强指令和已发布账本与归档摘要比对，依次核对六轮观察记录，再根据公开报告复算日期检查和首轮交付统计。它不会运行模型或执行私有提交。
+
+还可以在本地运行[合成示例与回归测试](evaluation/prospective-runs.md)。
 
 ```sh
 python -B scripts/evaluate_runs.py evaluation/examples/synthetic/plan.json evaluation/examples/synthetic/runs.json

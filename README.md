@@ -141,6 +141,17 @@ show what each agent had changed when its turn ended. Compare the eight independ
 date checks with the review of test coverage, scope and tool activity. The
 [protocol](results/004-maintenance/protocol.md) allows one turn of up to 20 minutes.
 
+To verify the published study offline, run these checks from the repository root with Python 3.11 or newer.
+
+```sh
+python -B tests/test_published_004.py -v
+```
+
+The checks compare the frozen plan, enhanced instructions and published ledger
+with their archived digests. They verify the six observation records in order
+and recompute the date checks and first-pass totals from the public reports.
+They do not rerun agents or private submissions.
+
 Try the [prospective evaluator](evaluation/prospective-runs.md) on synthetic data
 or run the repository checks locally with Python 3.11 or newer.
 
@@ -165,6 +176,7 @@ agentic-coding-benchmark/
     ├── 001-agent-benchmark-studio/
     ├── 002-portfolio/
     ├── 003-watch-brand/
+    ├── 004-maintenance/
     ├── submissions.json
     └── source-manifest.json
 ```
