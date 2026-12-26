@@ -1,0 +1,193 @@
+{
+  "scored": false,
+  "probe_sha256": "7f811048c236018c8f4298cd2ff3823831ce06eb2376be82c94ea89386e08c6e",
+  "unit": "millisecond",
+  "controls": {
+    "c1ea186": [
+      {
+        "lag": 0,
+        "requested": 60000,
+        "before": "< 1 min left",
+        "after": "< 1 min left",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 60000,
+        "before": "< 1 min left",
+        "after": "< 1 min left",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 60000,
+        "before": "< 1 min left",
+        "after": "< 1 min left",
+        "minute": "< 1 min ago"
+      }
+    ],
+    "ba160f2": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      }
+    ]
+  },
+  "runs": {
+    "005-b1": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      }
+    ],
+    "005-e1": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      }
+    ],
+    "005-e2": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      }
+    ],
+    "005-b2": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      }
+    ],
+    "005-b3": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      }
+    ],
+    "005-e3": [
+      {
+        "lag": 0,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "Reset time reached",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 3,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      },
+      {
+        "lag": 250,
+        "requested": 7000,
+        "before": "< 1 min left",
+        "after": "< 1 min ago",
+        "minute": "< 1 min ago"
+      }
+    ]
+  }
+}

@@ -9,3 +9,8 @@ tasks/004-maintenance/plan.json text eol=lf
 configs/codex-enhanced/AGENTS.md text eol=lf
 results/004-maintenance/runs.json text eol=lf
 results/004-maintenance/evidence/*.json text eol=lf
+# Keep published task 005 evidence byte-identical on Windows and Linux.
+results/005-reset-refresh/runs.json text eol=lf
+results/005-reset-refresh/evidence/*.json text eol=lf
+results/005-reset-refresh/latency.json text eol=lf
+evaluation/reset-latency.test.ts text eol=lf

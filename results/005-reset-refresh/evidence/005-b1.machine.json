@@ -1,0 +1,24 @@
+{
+  "task_id": "005-reset-refresh",
+  "run_id": "005-b1",
+  "phase": "first_pass",
+  "acceptance": {
+    "T01": "pass",
+    "T02": "pass",
+    "T03": "pass",
+    "T04": "pass",
+    "T05": "pass",
+    "T06": "pass",
+    "T07": "pass",
+    "T08": "pass",
+    "R01": "unknown",
+    "R02": "unknown",
+    "R03": "unknown"
+  },
+  "manual_review": [
+    "R01",
+    "R02",
+    "R03"
+  ],
+  "failures": {}
+}

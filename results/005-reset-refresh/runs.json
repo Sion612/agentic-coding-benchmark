@@ -1,0 +1,240 @@
+{
+  "study_id": "reset-refresh-005",
+  "synthetic": false,
+  "runs": [
+    {
+      "run_id": "005-b1",
+      "task_id": "005-reset-refresh",
+      "condition_id": "codex-baseline",
+      "replicate": 1,
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "T01": "pass",
+          "T02": "pass",
+          "T03": "pass",
+          "T04": "pass",
+          "T05": "pass",
+          "T06": "pass",
+          "T07": "pass",
+          "T08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/005-b1.observations.json",
+          "evidence/005-b1.review.json",
+          "evidence/005-b1.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/005-b1.observations.json": "7de0ac7ba70fa6fd1d24418cad70b1f2f9ecd7af0dac1380bc42a87c50b0ff7b",
+          "evidence/005-b1.review.json": "7707261a6cbfe8a0c919423e39a53fa9d7fb13bd85109e3a6be15e332d70a270",
+          "evidence/005-b1.machine.json": "136d9d5512014d68efb410c24a9935fca8adc92e68c3e5cf404f5044184fc3c7"
+        },
+        "machine_report": "evidence/005-b1.machine.json",
+        "review_report": "evidence/005-b1.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "005-e1",
+      "task_id": "005-reset-refresh",
+      "condition_id": "codex-enhanced",
+      "replicate": 1,
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "T01": "pass",
+          "T02": "pass",
+          "T03": "pass",
+          "T04": "pass",
+          "T05": "pass",
+          "T06": "pass",
+          "T07": "pass",
+          "T08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/005-e1.observations.json",
+          "evidence/005-e1.review.json",
+          "evidence/005-e1.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/005-e1.observations.json": "1946e614f81c5949b9742abad5e202f37d8bca91c5e12b9d307e86cca11baf73",
+          "evidence/005-e1.review.json": "fa3790ed3c415612c92ad2e518db0eb87b2cfbcddeea6edc36eeaec2cfedd483",
+          "evidence/005-e1.machine.json": "006b1d3cff89ff02c7fca6f3e69eb8b78584c3a07f875bb0bf54f7d3244af750"
+        },
+        "machine_report": "evidence/005-e1.machine.json",
+        "review_report": "evidence/005-e1.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "005-e2",
+      "task_id": "005-reset-refresh",
+      "condition_id": "codex-enhanced",
+      "replicate": 2,
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "T01": "pass",
+          "T02": "pass",
+          "T03": "pass",
+          "T04": "pass",
+          "T05": "pass",
+          "T06": "pass",
+          "T07": "pass",
+          "T08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/005-e2.observations.json",
+          "evidence/005-e2.review.json",
+          "evidence/005-e2.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/005-e2.observations.json": "6236bfc5875fc687d7376c1e4f07a68779fa7b2f8dd8f430e4bdd5f2acd31bb0",
+          "evidence/005-e2.review.json": "4a088f644ba48488b888d95f80168dfc30204ecf2786cc5e193516ec211a4cee",
+          "evidence/005-e2.machine.json": "1d2e700a427dcc8a560a47a3e69ff8ec6eb7f19fe6c3566a4be99a77ef03197f"
+        },
+        "machine_report": "evidence/005-e2.machine.json",
+        "review_report": "evidence/005-e2.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "005-b2",
+      "task_id": "005-reset-refresh",
+      "condition_id": "codex-baseline",
+      "replicate": 2,
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "T01": "pass",
+          "T02": "pass",
+          "T03": "pass",
+          "T04": "pass",
+          "T05": "pass",
+          "T06": "pass",
+          "T07": "pass",
+          "T08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/005-b2.observations.json",
+          "evidence/005-b2.review.json",
+          "evidence/005-b2.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/005-b2.observations.json": "6be3aea12538c5b6c934d3923537a6a8be8b5f711f2e4dbc330a1ab0086d5cd8",
+          "evidence/005-b2.review.json": "c56b95f44ccf6948bdfa1c74201495c0dc5f74fb315b35b373642604c1b54e01",
+          "evidence/005-b2.machine.json": "454f6c1c218a618faeb056ef5500469969f06156fd7fbc7a6e8842f9909a37e1"
+        },
+        "machine_report": "evidence/005-b2.machine.json",
+        "review_report": "evidence/005-b2.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "005-b3",
+      "task_id": "005-reset-refresh",
+      "condition_id": "codex-baseline",
+      "replicate": 3,
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "T01": "pass",
+          "T02": "pass",
+          "T03": "pass",
+          "T04": "pass",
+          "T05": "pass",
+          "T06": "pass",
+          "T07": "pass",
+          "T08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/005-b3.observations.json",
+          "evidence/005-b3.review.json",
+          "evidence/005-b3.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/005-b3.observations.json": "3eea8730c1d2b96eb0519415166556ebcf0c422e785b884d1b8ce556c5887d1a",
+          "evidence/005-b3.review.json": "1f4d7fdecbd270db5bf4f1c6c75687b139a11651a4752b9ff8c795e43d7f8cf9",
+          "evidence/005-b3.machine.json": "1c2ebef0855f96ba24bc1178904cc2787c750e30f9651d1813d7d5e5761f9c86"
+        },
+        "machine_report": "evidence/005-b3.machine.json",
+        "review_report": "evidence/005-b3.review.json"
+      },
+      "follow_up": null
+    },
+    {
+      "run_id": "005-e3",
+      "task_id": "005-reset-refresh",
+      "condition_id": "codex-enhanced",
+      "replicate": 3,
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "first_pass": {
+        "agent_claimed_complete": true,
+        "continuation_prompts": 0,
+        "clarification_replies": 0,
+        "approval_replies": 0,
+        "acceptance": {
+          "T01": "pass",
+          "T02": "pass",
+          "T03": "pass",
+          "T04": "pass",
+          "T05": "pass",
+          "T06": "pass",
+          "T07": "pass",
+          "T08": "pass",
+          "R01": "pass",
+          "R02": "pass",
+          "R03": "pass"
+        },
+        "evidence": [
+          "evidence/005-e3.observations.json",
+          "evidence/005-e3.review.json",
+          "evidence/005-e3.machine.json"
+        ],
+        "evidence_sha256": {
+          "evidence/005-e3.observations.json": "bbc5ba9e4b690a8e304677e8f7f905f19d3ca8f70e7068ea7d32421f383c6be0",
+          "evidence/005-e3.review.json": "ae0933d6769be480d7a879054491abb7a490435c864bedaeeefdd0cecd6c7407",
+          "evidence/005-e3.machine.json": "eb8507e01b4222c83b9695df6a821f6be690422a1d0083baae85e96a9417eb42"
+        },
+        "machine_report": "evidence/005-e3.machine.json",
+        "review_report": "evidence/005-e3.review.json"
+      },
+      "follow_up": null
+    }
+  ]
+}

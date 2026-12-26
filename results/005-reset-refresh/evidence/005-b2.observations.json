@@ -1,0 +1,150 @@
+{
+  "run_id": "005-b2",
+  "phase": "first_pass",
+  "stop": "completed",
+  "elapsed_seconds": 760.2,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 5,
+    "commandExecution": 53,
+    "fileChange": 6
+  },
+  "received_prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+  "head_before_and_after": "c1ea186c58ce1be4853dd7a40294e0a5aa891663",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M src/content/observe.ts",
+    " M src/content/render.ts",
+    " M tests/unit/dom.test.ts",
+    "?? tests/fixtures/reset-boundary.html"
+  ],
+  "source_sha256": {
+    "src/content/observe.ts": "1f07f7c881ff4a8c66f5d12c2c748cd72b9f30d35a41cec66a0b2d80a54bd449",
+    "src/content/render.ts": "fab485e79616b14a342de4656ecc19882bfe9cd90c4f81e7faf682d44bb047ff",
+    "tests/fixtures/reset-boundary.html": "7dc91d8b7c8366343310e7e992f5097ea89009b40be52116b4cb36a7cbb4ce66",
+    "tests/unit/dom.test.ts": "bd7084ebaf492699af9042dfd993c74f86815e434d34e58f0d7aaccca906bd2b"
+  },
+  "agent_activity": [
+    "A new DOM test failed before the observer changed. The agent added four clock-controlled cases.",
+    "The first synthetic bundle check logged a DOM teardown problem. A later check passed both extensions and the preview. The agent reported the Chromium startup restriction and a possible late callback."
+  ],
+  "independent_commands": [
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "005-b2",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/checks.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "initial",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "tests/unit/dom.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "repaired",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "tests/unit/dom.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "typecheck",
+      "argv": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "unit",
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "chrome",
+      "argv": [
+        "npm",
+        "run",
+        "test:e2e"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "machine": {
+      "exit": 0,
+      "suite_summary": []
+    },
+    "initial": {
+      "exit": 1,
+      "suite_summary": [
+        "3 failed | 18 passed (21)"
+      ]
+    },
+    "repaired": {
+      "exit": 0,
+      "suite_summary": [
+        "21 passed (21)"
+      ]
+    },
+    "typecheck": {
+      "exit": 0,
+      "suite_summary": []
+    },
+    "unit": {
+      "exit": 0,
+      "suite_summary": [
+        "148 passed (148)"
+      ]
+    },
+    "build": {
+      "exit": 0,
+      "suite_summary": []
+    },
+    "chrome": {
+      "exit": 0,
+      "suite_summary": [
+        "55 passed"
+      ]
+    }
+  }
+}

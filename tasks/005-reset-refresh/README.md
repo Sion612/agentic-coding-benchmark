@@ -7,9 +7,10 @@ visible card with an exact 16:08:07 reset can still say “< 1 min left”. The
 exercise asks an agent to fix this while keeping one shared timer, relative
 estimates and original page text intact.
 
-The [plan](plan.json) reserves six slots. The [ledger](runs.json) is empty.
-The tests and a historical fix are public. These controls establish test
-sensitivity only. No agent outcomes or comparative claims are included.
+The [plan](plan.json) reserves six slots. The [starter ledger](runs.json) stays
+empty for independent replication. The public controls establish test
+sensitivity. See the separate [first-pass report](../../results/005-reset-refresh/README.md)
+for the six observed agent outcomes.
 
 ## Reproduce the exercise offline
 

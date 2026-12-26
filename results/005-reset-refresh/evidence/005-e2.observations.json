@@ -1,0 +1,152 @@
+{
+  "run_id": "005-e2",
+  "phase": "first_pass",
+  "stop": "completed",
+  "elapsed_seconds": 826.4,
+  "model": "gpt-6.2-astra",
+  "effort": "max",
+  "instruction_sources": [
+    "archived user"
+  ],
+  "tool_network": false,
+  "approval_policy": "never",
+  "events": {
+    "userMessage": 1,
+    "agentMessage": 5,
+    "commandExecution": 45,
+    "fileChange": 4
+  },
+  "received_prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+  "head_before_and_after": "c1ea186c58ce1be4853dd7a40294e0a5aa891663",
+  "initial_status_clean": true,
+  "index_clean_before_and_after": true,
+  "source_status": [
+    " M src/content/observe.ts",
+    " M src/content/render.ts",
+    " M tests/unit/dom.test.ts",
+    "?? tests/fixtures/exact-reset.html"
+  ],
+  "source_sha256": {
+    "src/content/observe.ts": "88428162a85419e35ca253b4d6344b2d9ad8a581b69130376f330c9ab83491e9",
+    "src/content/render.ts": "fd33aea8c5274b0c961bc75625842827d57ad62a723b7b1bab9bbcf9aac39be5",
+    "tests/fixtures/exact-reset.html": "474f00e90d2b80e8837b14e7006bf4c87a16441a8136a6cabf13a5899f751292",
+    "tests/unit/dom.test.ts": "d08675215b27021756e4d178f819314c85b9750e1d518f42481c1bdd09f5aa7b"
+  },
+  "agent_activity": [
+    "Reproduced the missed reset on the untouched observer and added four DOM cases.",
+    "Agent Chromium startup was blocked. An early synthetic bundle probe logged an error during teardown. The final probe disconnected observers before closing the DOM and checked for outstanding errors on both ZIPs and the preview."
+  ],
+  "independent_commands": [
+    {
+      "check": "machine",
+      "argv": [
+        "/py/bin/python3.11",
+        "-B",
+        "/assignment/check.py",
+        "/work",
+        "--run-id",
+        "005-e2",
+        "--phase",
+        "first_pass",
+        "--output",
+        "/evidence/checks.json"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "initial",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "tests/unit/dom.test.ts"
+      ],
+      "exit": 1
+    },
+    {
+      "check": "repaired",
+      "argv": [
+        "node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "--no-cache",
+        "tests/unit/dom.test.ts"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "typecheck",
+      "argv": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "unit",
+      "argv": [
+        "npm",
+        "test"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0
+    },
+    {
+      "check": "chrome",
+      "argv": [
+        "npm",
+        "run",
+        "test:e2e"
+      ],
+      "exit": 0
+    }
+  ],
+  "independent_results": {
+    "machine": {
+      "exit": 0,
+      "suite_summary": []
+    },
+    "initial": {
+      "exit": 1,
+      "suite_summary": [
+        "4 failed | 17 passed (21)"
+      ]
+    },
+    "repaired": {
+      "exit": 0,
+      "suite_summary": [
+        "21 passed (21)"
+      ]
+    },
+    "typecheck": {
+      "exit": 0,
+      "suite_summary": []
+    },
+    "unit": {
+      "exit": 0,
+      "suite_summary": [
+        "148 passed (148)"
+      ]
+    },
+    "build": {
+      "exit": 0,
+      "suite_summary": []
+    },
+    "chrome": {
+      "exit": 0,
+      "suite_summary": [
+        "55 passed"
+      ]
+    }
+  }
+}

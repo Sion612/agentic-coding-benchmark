@@ -147,6 +147,10 @@ protocol](tasks/005-reset-refresh/protocol.md) fixes three attempts per
 condition. The starting code passes 3/8 checks and the historical fix
 passes 8/8. Those numbers calibrate the checker only.
 
+[All six first attempts](results/005-reset-refresh/README.md) passed the
+eleven criteria. Each condition scored 3/3. A [separate timing probe](evaluation/reset-latency.md)
+found two ways of displaying late callbacks. It did not affect the score.
+
 Use the [paired comparison](evaluation/compare-replicates.md) to see which
 repeats have two known outcomes. For task 004, only one of three pairs
 has known outcomes on both sides. The original counts are unchanged.
@@ -187,6 +191,7 @@ agentic-coding-benchmark/
     ├── 002-portfolio/
     ├── 003-watch-brand/
     ├── 004-maintenance/
+    ├── 005-reset-refresh/
     ├── submissions.json
     └── source-manifest.json
 ```

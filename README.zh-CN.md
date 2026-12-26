@@ -30,6 +30,9 @@ Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报�
 [冻结方案](tasks/005-reset-refresh/protocol.md#中文摘要)为两组各安排三次尝试。旧代码通过 3/8、历史修复通过 8/8，
 这两个数字只用于校准验收程序。
 
+[第 005 题六次首轮结果](results/005-reset-refresh/README.zh-CN.md)均通过十一项验收，基础组与增强组各 3/3。
+[补充观察](evaluation/reset-latency.md#回调延迟时显示什么)发现两种处理回调延迟的方式，未纳入评分。
+
 [配对检查](evaluation/compare-replicates.md)按题目和重复编号显示两组的证据是否齐全。第 004 题三组配对里，
 只有一组的双方交付结果都已确定。原始统计保持不变。
 
