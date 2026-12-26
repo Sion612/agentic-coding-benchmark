@@ -141,6 +141,16 @@ show what each agent had changed when its turn ended. Compare the eight independ
 date checks with the review of test coverage, scope and tool activity. The
 [protocol](results/004-maintenance/protocol.md) allows one turn of up to 20 minutes.
 
+[Task 005](tasks/005-reset-refresh/README.md) asks an agent to refresh an
+exact reset label in WhenReset between minute ticks. Its [first-pass
+protocol](tasks/005-reset-refresh/protocol.md) fixes three attempts per
+condition. The starting code passes 3/8 checks and the historical fix
+passes 8/8. Those numbers calibrate the checker only.
+
+Use the [paired comparison](evaluation/compare-replicates.md) to see which
+repeats have two known outcomes. For task 004, only one of three pairs
+has known outcomes on both sides. The original counts are unchanged.
+
 To verify the published study offline, run these checks from the repository root with Python 3.11 or newer.
 
 ```sh

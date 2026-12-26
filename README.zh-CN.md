@@ -26,6 +26,13 @@ Gemini 团队在 [DemoLab README](https://github.com/google-gemini/demolab) 报�
 
 [任务 004](tasks/004-maintenance/README.zh-CN.md) 以 RubricTrail 中把开放提交日误当成截止日的问题为起点。[首轮实验结果](results/004-maintenance/README.zh-CN.md)分别列出八项日期检查、回归测试复核、修改范围和操作记录。[冻结方案](results/004-maintenance/protocol.md)规定每次只发一次提示，限时 20 分钟。
 
+[任务 005](tasks/005-reset-refresh/README.zh-CN.md)要求修复 WhenReset 的整分之间到点刷新问题。
+[冻结方案](tasks/005-reset-refresh/protocol.md#中文摘要)为两组各安排三次尝试。旧代码通过 3/8、历史修复通过 8/8，
+这两个数字只用于校准验收程序。
+
+[配对检查](evaluation/compare-replicates.md)按题目和重复编号显示两组的证据是否齐全。第 004 题三组配对里，
+只有一组的双方交付结果都已确定。原始统计保持不变。
+
 在仓库根目录使用 Python 3.11 或更高版本，离线复核第 004 题的公开结果。
 
 ```sh
