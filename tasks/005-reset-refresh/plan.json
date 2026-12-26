@@ -1,0 +1,22 @@
+{
+  "study_id": "reset-refresh-005",
+  "synthetic": false,
+  "tasks": {
+    "005-reset-refresh": {
+      "repository": "https://github.com/Sion612/whenreset",
+      "base_commit": "c1ea186c58ce1be4853dd7a40294e0a5aa891663",
+      "prompt_file": "prompt.txt",
+      "machine_cases": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08"],
+      "prompt_sha256": "27e2229f55dac85dd449f56e9872d59764f89e4222da5e176d34b5bcfb12c6d2",
+      "cases": ["T01", "T02", "T03", "T04", "T05", "T06", "T07", "T08", "R01", "R02", "R03"]
+    }
+  },
+  "runs": [
+    {"run_id": "005-b1", "task_id": "005-reset-refresh", "condition_id": "codex-baseline", "replicate": 1},
+    {"run_id": "005-e1", "task_id": "005-reset-refresh", "condition_id": "codex-enhanced", "replicate": 1},
+    {"run_id": "005-e2", "task_id": "005-reset-refresh", "condition_id": "codex-enhanced", "replicate": 2},
+    {"run_id": "005-b2", "task_id": "005-reset-refresh", "condition_id": "codex-baseline", "replicate": 2},
+    {"run_id": "005-b3", "task_id": "005-reset-refresh", "condition_id": "codex-baseline", "replicate": 3},
+    {"run_id": "005-e3", "task_id": "005-reset-refresh", "condition_id": "codex-enhanced", "replicate": 3}
+  ]
+}
